@@ -1,22 +1,35 @@
-############# English navigation ##############
-
-# main menu
 [[main]]
+identifier = "home"
 name = "Home"
 url = "/"
 weight = 1
 
 [[main]]
-name = "Blog"
-url = "/blog/"
+identifier = "projects"
+name = "Projects"
+url = "/projects/"
 weight = 2
 
 [[main]]
-name = "Projects"
-url = "/projects/"
+identifier = "publications"
+name = "Publications"
+url = "/publications/"
 weight = 3
 
 [[main]]
-name = "Contact"
-url = "/contact/"
+identifier = "news"
+name = "News"
+url = "/news/"
 weight = 4
+
+[[main]]
+identifier = "people"
+name = "People"
+url = "/people/"
+weight = 5
+
+[[main]]
+identifier = "collaboration"
+name = "International Collaboration"
+url = "/collaboration/"
+weight = 6

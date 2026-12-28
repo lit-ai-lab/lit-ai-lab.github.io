@@ -12,3 +12,36 @@ search_initial_message: Type something to search..
 search_navigate: to navigate
 search_select: to select
 search_close: to close
+menu: Menu
+skip: Skip to content
+languages: Language
+affiliation: School of Software, Hallym University
+address: 1 Hallymdaehak-gil, Chuncheon, Gangwon 24252, Republic of Korea
+contact: Contact
+view_projects: Explore projects
+publications: Publications
+areas: Research Areas
+latest: Latest News
+more: All news
+external: External Funding
+internal: University Funding
+pi: Principal investigator
+co: Co-investigator
+to: to
+international: International
+domestic: Domestic
+find_papers: Search title, author or year
+no_papers: No matching publications in this section.
+lab: Lab news
+press: Press
+campus: University
+all_news: All news
+investigator: Principal Investigator
+researchers: Researchers
+professor: Assistant Professor
+school: School of Software, Hallym University
+prev: Previous photo
+next: Next photo
+upload: Preview a photo in this browser
+clear: Clear photo preview
+not_found: We couldn’t find this page.

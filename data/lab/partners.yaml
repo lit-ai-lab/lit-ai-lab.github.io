@@ -1,0 +1,36 @@
+- id: utrecht
+  logo: utrecht.png
+  university: Utrecht University
+  country:
+    en: Netherlands
+    ko: 네덜란드
+  acronym: NPAI
+  unit: National Police Lab AI
+  partners: Floris Bex
+  area:
+    en: Legal argumentation and reasoning about competing hypotheses
+    ko: 법적 논증과 경쟁 가설 추론
+- id: portsmouth
+  logo: portsmouth.jpg
+  university: University of Portsmouth
+  country:
+    en: United Kingdom
+    ko: 영국
+  acronym: CCEC
+  unit: Centre for Cybercrime and Economic Crime
+  partners: Vasileios Karagiannopoulos
+  area:
+    en: Interpreting evidence and training investigators in cybercrime cases
+    ko: 사이버범죄 증거 해석과 수사 훈련
+- id: uppsala
+  logo: uppsala.png
+  university: Uppsala University
+  country:
+    en: Sweden
+    ko: 스웨덴
+  acronym: EB-CRIME
+  unit: International Centre for Evidence-Based Criminal Law
+  partners: Marie Allen, Moa Lidén
+  area:
+    en: DNA analysis and the reliability of evidence assessment
+    ko: DNA 증거 분석과 증거 판단의 신뢰성

@@ -1,0 +1,131 @@
+international:
+- year: 2026
+  title: 'When correct is not enough: Deconstructing legal causal reasoning capability in large language models'
+  url: https://doi.org/10.1016/j.knosys.2026.116625
+  authors:
+  - Jee Won Park
+  - Sungmi Park
+  venue: Knowledge-Based Systems
+  pages: 351, Part A, 116625
+- year: 2026
+  title: 'VishBox v2: A Multi-Agent System for Adaptive Voice Phishing Simulation'
+  url: https://aclanthology.org/2026.acl-industry.145/
+  authors:
+  - Daon Choi
+  - Yoonmo Yang
+  - Yunyi Hong
+  - Heedou Kim
+  - Sungmi Park
+  venue: ACL 2026, Industry Track
+  pages: 2168–2182
+- year: 2026
+  title: Structure-Aware Counterargument Generation via GraphRAG in DNA Evidence Cases
+  url: https://ceur-ws.org/Vol-4253/paper2.pdf
+  authors:
+  - Jee Won Park
+  - Sungmi Park
+  venue: RELAF at ICAIL 2026
+  pages: CEUR Workshop Proceedings 4253, 11–24
+- year: 2026
+  title: 'VishBox: An AI-Agent-Based Adaptive Voice Phishing Simulation Framework for Cybersecurity Education'
+  url: https://doi.org/10.1109/ACCESS.2026.3667823
+  authors:
+  - Yoonmo Yang
+  - Daon Choi
+  - Yunyi Hong
+  - Jee-Won Park
+  - Jae-Yong Yu
+  - Hee-Dou Kim
+  - Sungmi Park
+  venue: IEEE Access
+  pages: 14, 39672–39686
+- year: 2025
+  title: 'Objection, your honor!: an LLM-driven approach for generating Korean criminal case counterarguments'
+  url: https://doi.org/10.1007/s10506-025-09432-2
+  authors:
+  - Sungmi Park
+  - Ari Choi
+  - Roseop Park
+  venue: Artificial Intelligence and Law
+  pages: Online first
+- year: 2024
+  title: Lessons learned building a legal inference dataset
+  url: https://doi.org/10.1007/s10506-023-09370-x
+  authors:
+  - Sungmi Park
+  - Joshua I. James
+  venue: Artificial Intelligence and Law
+  pages: 32(4), 1011–1044
+- year: 2023
+  title: 'The Future of Digital Investigation: Automated Legal Inference'
+  url: https://doi.org/10.1109/MSEC.2022.3223187
+  authors:
+  - Sungmi Park
+  venue: IEEE Security & Privacy
+  pages: 21(1), 84–90
+domestic:
+- year: 2025
+  title: AI기반 Engisch의 경합가설소거이론을 통한 수사결과 검증 알고리즘 개발에 관한 연구
+  url: https://doi.org/10.46225/CIS.2025.12.11.3.187
+  authors:
+  - 박성미
+  - 원광재
+  - 박노섭
+  venue: 범죄수사학연구
+  pages: 11(3), 187–219
+- year: 2025
+  title: 수사 확증편향 해소를 위한 AI 기반 계층형 타임라인 생성·검증 시스템연구
+  url: https://doi.org/10.22826/jpl.2025.23.3.89
+  authors:
+  - 원광재
+  - 박노섭
+  - 박성미
+  venue: 경찰법연구
+  pages: 23(3), 89–149
+- year: 2025
+  title: AI 기반 보이스피싱 시뮬레이션을 활용한 개인 맞춤형 사이버보안 교육 방법론 연구 - 피해자 특성별 취약성 분석 및 예방 전략 도출을 중심으로 -
+  url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12416252
+  authors:
+  - 홍윤이
+  - 최다온
+  - 양윤모
+  - 박지원
+  - 박성미
+  venue: 한국통신학회 2025 한국 인공지능 학술대회
+  pages: 222–224
+- year: 2023
+  title: 법률영역에서 GPT-4 활용 가능성과 시사점 - 법학적성시험(LEET) 중심으로 -
+  url: https://doi.org/10.22732/CeLPU.2023.16.1.7
+  authors:
+  - 박성미
+  - 박지원
+  - 안정민
+  venue: 경제규제와 법
+  pages: 16(1), 7–28
+- year: 2022
+  title: '스마트 치안 기술 활성화를 위한 형사사법정보 활용 방안 : 개인정보보호와의 균형을 중심으로'
+  url: https://doi.org/10.46225/CIS.2022.12.8.2.205
+  authors:
+  - 박성미
+  - 안정민
+  venue: 범죄수사학연구
+  pages: 8(2), 205–224
+- year: 2022
+  title: 개체명 인식과 이벤트 추출을 통한 판결문 범죄사실 구성요소 및 스토리라인 시각화방안 연구
+  url: https://lifs.hallym.ac.kr/pubs/lee_studyelements_2022.pdf
+  authors:
+  - 이유나
+  - 박성미
+  - 박노섭
+  venue: 한국정보처리학회 ACK 2022
+  pages: 29(2), 490–492
+- year: 2021
+  title: 사법분야 인공지능 발전을 위한 판결문 데이터 개선방안 - ‘판결서 인터넷열람 서비스’를 중심으로 -
+  url: https://doi.org/10.22826/jpl.2021.19.3.3
+  authors:
+  - 박성미
+  - 이유나
+  - 최아리
+  - 안정민
+  venue: 경찰법연구
+  pages: 19(3), 3–36

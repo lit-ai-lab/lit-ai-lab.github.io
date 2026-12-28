@@ -1,0 +1,34 @@
+{{ define "main" }}
+{{ $groups := slice "international" "domestic" }}
+<div class="wrap content bibliography">
+  <div class="tools">
+    <div class="filters" role="group" aria-label="{{ T "publications" }}">
+      {{ range $groups }}
+      <button type="button" aria-controls="{{ . }}" aria-pressed="{{ eq . "international" }}">{{ T . }} <span class="count">{{ len (index site.Data.lab.publications .) }}</span></button>
+      {{ end }}
+    </div>
+    <input type="search" aria-label="{{ T "find_papers" }}" placeholder="{{ T "find_papers" }}" autocomplete="off">
+  </div>
+  {{ range $groups }}
+    {{ $papers := index site.Data.lab.publications . }}
+    <section id="{{ . }}" aria-label="{{ T . }}">
+      {{ $years := slice }}
+      {{ range $papers }}{{ $years = $years | append .year }}{{ end }}
+      {{ range sort ($years | uniq) "value" "desc" }}
+      <section class="year">
+        <h2>{{ . }}</h2><div>
+        {{ range where $papers "year" . }}
+          <article class="paper" lang="{{ if in .authors "박성미" }}ko{{ else }}en{{ end }}">
+            <h3><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }} {{ partial "arrow.html" . }}</a></h3>
+            <p>{{ range $i,$name := .authors }}{{ if $i }}, {{ end }}{{ if in (slice "박성미" "Sungmi Park") $name }}<strong>{{ $name }}</strong>{{ else }}{{ $name }}{{ end }}{{ end }}</p>
+            <div><cite>{{ .venue }}</cite> <span>{{ .pages }}</span></div>
+          </article>
+        {{ end }}
+        </div>
+      </section>
+      {{ end }}
+    </section>
+  {{ end }}
+  <p class="empty" role="status" hidden>{{ T "no_papers" }}</p>
+</div>
+{{ end }}

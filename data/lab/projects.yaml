@@ -1,0 +1,89 @@
+external:
+- title:
+    en: Testing Investigative Hypotheses with Multiple AI Agents and Expert Knowledge
+    ko: 수사 증거 추론 고도화를 위한 전문가 지식 기반 다중 에이전트 가설 검증 시스템 연구
+  funder:
+    en: National Research Foundation of Korea
+    ko: 한국연구재단
+  role: pi
+  start: 2026-03
+  end: 2031-02
+  program:
+    en: Early Career Research, Type B
+    ko: 신진연구 유형 B
+- title:
+    en: Modular Watermarking for Generative Model Compliance
+    ko: 생성모델 컴플라이언스를 위한 모듈형 워터마킹 기술 연구실
+  funder:
+    en: National Research Foundation of Korea
+    ko: 한국연구재단
+  role: co
+  start: 2025-06
+  end: 2028-05
+  program:
+    en: Global Basic Research Laboratory
+    ko: 글로벌 기초연구실
+- title:
+    en: Integrated AI System for Criminal Investigation Support
+    ko: AI 기반 범죄수사 지원 통합시스템
+  funder:
+    en: COMPA (과학기술사업화진흥원)
+    ko: 과학기술사업화진흥원
+  role: co
+  start: 2025-04
+  end: 2027-03
+- title:
+    en: Integrated Analysis and Reasoning System for Cybercrime Investigations
+    ko: 사이버범죄 수사단서 통합분석 및 추론시스템 개발
+  funder:
+    en: Korean National Police Agency
+    ko: 경찰청
+  role: co
+  start: 2025-04
+  end: 2028-12
+- title:
+    en: Using AI to Analyze Internal Audit Results
+    ko: 인공지능을 활용한 자체감사결과 분석 방법 연구
+  funder:
+    en: Audit and Inspection Research Institute, Board of Audit and Inspection of Korea
+    ko: 감사원 감사연구원
+  role: co
+  start: 2025-03
+  end: 2025-08
+internal:
+- title:
+    en: Attacks on LLM Guardrails and Model Compliance
+    ko: LLM 가드레일 공격 및 컴플라이언스 연구
+  funder:
+    en: Hallym University
+    ko: 한림대학교
+  role: pi
+  start: 2026-05
+  end: 2027-01
+- title:
+    en: An AI Response Evaluation Hub for Education
+    ko: 교육용 AI 응답 평가 허브 구축 연구
+  funder:
+    en: Hallym University
+    ko: 한림대학교
+  role: pi
+  start: 2025-06
+  end: 2026-01
+- title:
+    en: A Healthcare AI Assurance Framework for Korea
+    ko: 한국형 Healthcare AI Assurance 평가 프레임워크 개발
+  funder:
+    en: Hallym University
+    ko: 한림대학교
+  role: co
+  start: 2025-06
+  end: 2026-01
+- title:
+    en: AI Tools for Summarizing Video Lectures and Generating Course Materials
+    ko: AI 기반 동영상 강의 요약 및 수업자료 자동 생성 도구 개발
+  funder:
+    en: Hallym University
+    ko: 한림대학교
+  role: pi
+  start: 2024-11
+  end: 2025-02

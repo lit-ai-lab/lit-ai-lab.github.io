@@ -1,0 +1,27 @@
+{{ define "main" }}
+<div class="wrap content people">
+  <section class="pi">
+    <h2>{{ T "investigator" }}</h2>
+    {{ partial "photo.html" (dict "id" "sungmi" "name" "Sungmi Park" "group" "people") }}
+    <div>
+      <h3>{{ if eq .Lang "ko" }}박성미{{ else }}Sungmi Park, Ph.D.{{ end }}</h3>
+      <p>{{ if eq .Lang "ko" }}Sungmi Park, Ph.D.{{ else }}박성미{{ end }}</p>
+      <p>{{ T "professor" }}<br>{{ T "school" }}</p>
+      <a href="mailto:sungmi.park@hallym.ac.kr">sungmi.park@hallym.ac.kr</a>
+      <a href="https://orcid.org/0000-0003-2265-3013">ORCID {{ partial "arrow.html" . }}</a>
+    </div>
+  </section>
+  <section>
+    <h2>{{ T "researchers" }}</h2>
+    <div class="roster">
+      {{ range site.Data.lab.researchers }}
+      <article>
+        {{ partial "photo.html" (dict "id" .id "name" .name.en "group" "people") }}
+        <h3>{{ index .name $.Lang }}</h3>
+        <p lang="{{ if eq $.Lang "en" }}ko{{ else }}en{{ end }}">{{ if eq $.Lang "en" }}{{ .name.ko }}{{ else }}{{ .name.en }}{{ end }}</p>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+</div>
+{{ end }}

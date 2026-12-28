@@ -1,22 +1,35 @@
-############# Korean navigation ##############
-
-# main menu
 [[main]]
+identifier = "home"
 name = "홈"
 url = "/"
 weight = 1
 
 [[main]]
-name = "블로그"
-url = "/blog/"
+identifier = "projects"
+name = "연구과제"
+url = "/projects/"
 weight = 2
 
 [[main]]
-name = "프로젝트"
-url = "/projects/"
+identifier = "publications"
+name = "논문"
+url = "/publications/"
 weight = 3
 
 [[main]]
-name = "연락처"
-url = "/contact/"
+identifier = "news"
+name = "소식"
+url = "/news/"
 weight = 4
+
+[[main]]
+identifier = "people"
+name = "구성원"
+url = "/people/"
+weight = 5
+
+[[main]]
+identifier = "collaboration"
+name = "국제 협력"
+url = "/collaboration/"
+weight = 6

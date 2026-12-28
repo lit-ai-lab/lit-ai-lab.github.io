@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="wrap content partners trio">
+  {{ range site.Data.lab.partners }}
+    <article>
+      <div class="partner-logo"><img src="{{ printf "brand/%s" .logo | relURL }}" alt="{{ .university }}"></div>
+      <span class="country">{{ index .country $.Lang }}</span>
+      <h2>{{ .university }}</h2>
+      <div class="lab"><strong>{{ .acronym }}</strong><p>{{ .unit }}</p></div>
+      <h3>{{ .partners }}</h3>
+      <p>{{ index .area $.Lang }}</p>
+      {{ partial "photo.html" (dict "id" .id "name" .university "group" "partners") }}
+    </article>
+  {{ end }}
+</div>
+{{ end }}
