@@ -97,3 +97,30 @@ path = "github.com/gethugothemes/hugo-modules/seo-tools/google-tag-manager"
 
 [[imports]]
 path = "github.com/hugomods/mermaid"
+
+# Keep the theme examples in the repository and out of the lab site.
+[[mounts]]
+source = "content/english"
+target = "content"
+lang = "en"
+excludeFiles = [
+  "about/_index.md", "pages/elements.md", "sections/testimonial.md",
+  "authors/_index.md", "authors/john-doe.md", "authors/sam-wilson.md", "authors/william-jacob.md"
+]
+
+# The Korean section has its own menus, section pages and translations.
+[[mounts]]
+source = "content/korean"
+target = "content"
+lang = "ko"
+
+[[mounts]]
+source = "content/english"
+target = "content"
+lang = "ko"
+# Share the legacy posts and untranslated projects without copying them.
+# Remove a path here when a dedicated Korean version is added.
+includeFiles = [
+  "blog/blog_01_daon.md", "blog/blog_01_yoonmo.md", "blog/blog_01_yunyi.md",
+  "projects/dfexpert.md", "projects/digital-evidence.md", "projects/llm-evalhub.md"
+]

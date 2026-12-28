@@ -16,11 +16,6 @@ Hallym University
 1 Hallymdaehak-gil, Chuncheon-si  
 Gangwon-do, South Korea 24252
 
-## 📞 Phone
-
-**Office:** +82-33-248-1234  
-**Lab:** +82-33-248-5678
-
 ## 🔬 Research Areas
 
 - Automated Decision Making Systems

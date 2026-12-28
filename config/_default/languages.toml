@@ -1,6 +1,11 @@
-################ English language ##################
 [en]
-languageName = "En"
+languageName = "English"
 languageCode = "en-us"
-contentDir = "content/english"
+title = "LIT AI Lab"
 weight = 1
+
+[ko]
+languageName = "한국어"
+languageCode = "ko-kr"
+title = "LIT AI Lab"
+weight = 2
