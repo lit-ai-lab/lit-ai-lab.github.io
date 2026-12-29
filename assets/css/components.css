@@ -21,6 +21,10 @@
   @apply text-lg leading-snug md:text-xl;
 }
 
+.page-heading + section .content h2.h5 {
+  @apply text-lg;
+}
+
 /* container */
 .container {
   @apply mx-auto xl:!max-w-[1320px] px-4;
