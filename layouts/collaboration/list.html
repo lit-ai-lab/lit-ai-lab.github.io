@@ -1,24 +1,28 @@
 {{ define "main" }}
   {{ partial "page-header" . }}
-  <section class="section">
-    <div class="container">
-      <div class="row gy-4">
-        {{ range site.Data.lab.partners }}
-          <div class="md:col-6 lg:col-4">
-            <article class="bg-light dark:bg-darkmode-light rounded p-8 text-center h-full">
-              <div class="bg-white rounded mb-6 p-4">
-                <img class="mx-auto h-24 w-full object-contain" src="{{ printf "brand/%s" .logo | relURL }}" alt="{{ .university }}">
-              </div>
-              <h4 class="mb-3">{{ .university }}</h4>
-              <p class="mb-4">{{ index .country $.Lang }}</p>
-              <p class="mb-4"><strong>{{ .acronym }}</strong><br>{{ .unit }}</p>
-              <p class="mb-4"><strong>{{ .partners }}</strong></p>
-              <p>{{ index .area $.Lang }}</p>
-              {{ partial "photo.html" (dict "id" .id "name" .university "group" "partners") }}
-            </article>
+  <section class="section-sm">
+    <div class="container grid gap-y-14 text-center md:grid-cols-3 md:gap-x-8 md:gap-y-0 lg:gap-x-12">
+      {{ range site.Data.lab.partners }}
+        <article class="min-w-0 md:row-span-6 md:grid md:grid-rows-subgrid">
+          <div class="mb-6 flex h-[108px] items-center justify-center">
+            <img class="max-h-full w-auto max-w-[min(88%,220px)] object-contain mix-blend-multiply dark:mix-blend-screen dark:grayscale dark:invert"
+              src="{{ printf "brand/%s" .logo | relURL }}" alt="{{ .university }}">
           </div>
-        {{ end }}
-      </div>
+          <h2 class="h4 mb-2">{{ .university }}</h2>
+          <p class="mb-6 text-sm text-gray-600 dark:text-gray-300">{{ index .country $.Lang }}</p>
+          <div class="mb-5">
+            <h3 class="h5 mb-1">{{ .acronym }}</h3>
+            <p class="mx-auto max-w-[34ch] text-balance">{{ .unit }}</p>
+          </div>
+          <div>
+            <p class="mb-1 font-semibold">{{ .partners }}</p>
+            <p class="mx-auto max-w-[36ch] text-pretty text-gray-600 dark:text-gray-300">{{ index .area $.Lang }}</p>
+          </div>
+          <div class="mt-3">
+            {{ partial "photo.html" (dict "id" .id "name" .university "group" "partners") }}
+          </div>
+        </article>
+      {{ end }}
     </div>
   </section>
   {{ with resources.Get "js/photos.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}

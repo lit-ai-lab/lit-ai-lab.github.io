@@ -1,0 +1,14 @@
+<div class="page-heading container text-center">
+  <div class="from-body to-light dark:from-darkmode-body dark:to-darkmode-light rounded-xl bg-gradient-to-b px-4 py-4 md:py-5">
+    <h1 class="mx-auto max-w-[52ch] text-balance text-2xl leading-snug md:text-3xl">{{ .Title }}</h1>
+    {{ if .IsPage }}
+      <nav class="mt-1 text-sm text-gray-600 dark:text-gray-300">
+        <a class="hover:underline" href="{{ site.Home.RelPermalink }}">{{ T "home" }}</a>
+        <span class="mx-1" aria-hidden="true">/</span>
+        <a class="hover:underline" href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a>
+      </nav>
+    {{ else }}
+      {{ partial "components/breadcrumb" (dict "Context" . "Class" "mt-1 text-sm") }}
+    {{ end }}
+  </div>
+</div>

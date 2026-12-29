@@ -30,7 +30,8 @@ google_adsense = ""     # example: ca-pub-xxxxxxxxxxxxxxxx
 # custom script on header, example: custom_script= "<script>console.log(\"Hello World\")</script>"
 custom_script = ""
 # copyright
-copyright = "© 2025 LIT AI Lab. All Rights Reserved."
+copyright = "2026@LIT AI LAB"
+footer_email = "sungmi.park@hallym.ac.kr"
 
 # Preloader
 # preloader module: https://github.com/gethugothemes/hugo-modules/tree/master/components/preloader

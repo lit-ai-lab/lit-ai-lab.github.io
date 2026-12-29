@@ -1,20 +1,19 @@
 {{ define "main" }}
   {{ partial "page-header" . }}
-
-  <section class="section">
+  <section class="section-sm">
     <div class="container">
       {{ with .Content }}<div class="content mb-16">{{ . }}</div>{{ end }}
       {{ range slice "external" "internal" }}
-        {{ $projects := where $.RegularPages "Params.funding" . }}
-        {{ if $projects }}
-          <h2 class="h3 mb-6">{{ T . }} ({{ len $projects }})</h2>
-          <div class="row gy-4 mb-14" id="{{ . }}">
-            {{ range $projects.ByWeight }}
-              <div class="lg:col-4 md:col-6">
-                {{ partial "components/project-card" . }}
-              </div>
-            {{ end }}
-          </div>
+        {{ $group := . }}
+        {{ with where $.RegularPages "Params.funding" $group }}
+          <section class="mb-14 last:mb-0" aria-labelledby="heading-{{ $group }}">
+            <h2 class="h3 mb-5" id="heading-{{ $group }}">{{ T $group }} ({{ len . }})</h2>
+            <ul id="{{ $group }}" class="border-t border-border dark:border-darkmode-border">
+              {{ range .ByWeight }}
+                {{ partial "components/project-row" . }}
+              {{ end }}
+            </ul>
+          </section>
         {{ end }}
       {{ end }}
     </div>

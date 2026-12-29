@@ -7,6 +7,20 @@
   @apply py-16 xl:py-20;
 }
 
+.page-heading + :is(.section, .section-sm) {
+  @apply pt-6 md:pt-9;
+}
+
+/* Keep section labels below the page title in both languages. */
+.page-heading + section h2:is(.h3, .h4),
+.page-heading + section .content h2:not(.h5) {
+  @apply text-xl md:text-2xl;
+}
+
+.page-heading + section :is(h3.h5, article h4) {
+  @apply text-lg leading-snug md:text-xl;
+}
+
 /* container */
 .container {
   @apply mx-auto xl:!max-w-[1320px] px-4;

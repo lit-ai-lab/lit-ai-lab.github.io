@@ -57,3 +57,32 @@ code {
 blockquote > p {
   @apply !my-0;
 }
+
+/* Hangul from @fontsource/nanum-gothic 6.0.1, SIL OFL 1.1. */
+@font-face {
+  font-family: "Nanum Gothic";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/nanum-gothic-korean-400-normal.woff2") format("woff2");
+  unicode-range: U+3131-3163, U+3165-318E, U+AC00-D7A3;
+}
+
+@font-face {
+  font-family: "Nanum Gothic";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/nanum-gothic-korean-700-normal.woff2") format("woff2");
+  unicode-range: U+3131-3163, U+3165-318E, U+AC00-D7A3;
+}
+
+body {
+  --font-primary: Heebo, "Nanum Gothic", "Malgun Gothic", sans-serif;
+  --font-secondary: Signika, "Nanum Gothic", "Malgun Gothic", sans-serif;
+}
+
+:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}

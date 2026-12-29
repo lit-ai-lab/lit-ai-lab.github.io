@@ -1,15 +1,19 @@
 {{ define "main" }}
   {{ partial "page-header" . }}
-  <section class="section">
+  <section class="section-sm">
     <div class="container">
-      <div class="row">
+      <ul class="news-list border-t border-border dark:border-darkmode-border">
         {{ range .RegularPages.ByDate.Reverse }}
-          <article class="md:col-6 lg:col-4 mb-14">
-            {{ partial "news-meta.html" . }}
-            {{ partial "components/blog-card" . }}
-          </article>
+          <li class="border-b border-border dark:border-darkmode-border">
+            <a class="group grid grid-cols-[auto_1fr_auto] items-center gap-x-4 gap-y-1 py-4 md:grid-cols-[6.5rem_6.5rem_minmax(0,1fr)_auto] md:py-5" href="{{ .RelPermalink }}">
+              <time class="text-sm tabular-nums text-gray-600 dark:text-gray-300 md:text-base" datetime="{{ .Date.Format (cond .Params.month_only "2006-01" "2006-01-02") }}">{{ .Date.Format (cond .Params.month_only "2006.01" "2006.01.02") }}</time>
+              <span class="text-sm text-gray-600 dark:text-gray-300">{{ T .Params.story_type }}</span>
+              <h2 class="col-span-2 text-lg leading-snug group-hover:underline underline-offset-4 md:col-span-1 md:text-xl">{{ .Title }}</h2>
+              <i class="fa-solid fa-chevron-right col-start-3 row-span-2 row-start-1 text-xs text-text-light md:col-start-4 md:row-span-1" aria-hidden="true"></i>
+            </a>
+          </li>
         {{ end }}
-      </div>
+      </ul>
     </div>
   </section>
 {{ end }}

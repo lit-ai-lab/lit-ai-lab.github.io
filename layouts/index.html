@@ -1,10 +1,7 @@
 {{ define "main" }}
-  <!-- Owl Flock Hero Section -->
-  {{ partial "owl-flock.html" . }}
-
   <!-- Banner -->
   {{ with .Params.banner }}
-    <section class="section pt-14 relative">
+    <section class="pt-14 relative">
       <div class="container relative z-10">
         <div class="row justify-center">
           <div class="lg:col-7 md:col-9 mb-8 text-center">
@@ -28,21 +25,9 @@
               {{ end }}
             {{ end }}
           </div>
-          <div class="col-12">
-            <div id="thought-flow-container" class="relative w-full">
-              {{ if .image_dark }}
-                <!-- Light mode banner -->
-                {{ partial "image" (dict "Src" .image "Alt" "Banner image" "Loading" "eager" "Class" "mx-auto lg:!max-w-[800px] block dark:hidden" "DisplayXL" "800x" ) }}
-                <!-- Dark mode banner -->
-                {{ partial "image" (dict "Src" .image_dark "Alt" "Banner image" "Loading" "eager" "Class" "mx-auto lg:!max-w-[800px] hidden dark:block" "DisplayXL" "800x" ) }}
-              {{ else }}
-                <!-- Fallback to single image if no dark mode image -->
-                {{ partial "image" (dict "Src" .image "Alt" "Banner image" "Loading" "eager" "Class" "mx-auto lg:!max-w-[800px]" "DisplayXL" "800x" ) }}
-              {{ end }}
-            </div>
-          </div>
         </div>
       </div>
+      {{ partial "owl-flock.html" . }}
     </section>
   {{ end }}
   <!-- /Banner -->

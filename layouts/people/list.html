@@ -16,18 +16,22 @@
           </article>
         </div>
       </div>
-      <h2 class="h3 mb-6">{{ T "researchers" }}</h2>
-      <div class="row gy-4">
-        {{ range site.Data.lab.researchers }}
-          <div class="md:col-6 lg:col-4">
-            <article class="bg-light dark:bg-darkmode-light rounded p-8 text-center">
-              {{ partial "photo.html" (dict "id" .id "name" .name.en "group" "people") }}
-              <h4 class="mb-3">{{ index .name $.Lang }}</h4>
-              <p>{{ if eq $.Lang "en" }}{{ .name.ko }}{{ else }}{{ .name.en }}{{ end }}</p>
-            </article>
+      {{ range $i, $group := slice "researchers" "alumni" }}
+        {{ with index site.Data.lab $group }}
+          <h2 class="h3 mb-6{{ if $i }} mt-14{{ end }}">{{ T $group }}</h2>
+          <div class="row gy-4">
+            {{ range . }}
+              <div class="md:col-6 lg:col-4">
+                <article class="bg-light dark:bg-darkmode-light rounded p-8 text-center">
+                  {{ partial "photo.html" (dict "id" .id "name" .name.en "group" "people") }}
+                  <h4 class="mb-3">{{ index .name $.Lang }}</h4>
+                  <p>{{ if eq $.Lang "en" }}{{ .name.ko }}{{ else }}{{ .name.en }}{{ end }}</p>
+                </article>
+              </div>
+            {{ end }}
           </div>
         {{ end }}
-      </div>
+      {{ end }}
     </div>
   </section>
   {{ with resources.Get "js/photos.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}

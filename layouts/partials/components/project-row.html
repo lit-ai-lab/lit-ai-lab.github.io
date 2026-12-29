@@ -1,0 +1,20 @@
+<li class="border-b border-border dark:border-darkmode-border">
+  <a class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-5 gap-y-2 py-5 md:grid-cols-[minmax(0,1fr)_11rem_auto] lg:grid-cols-[minmax(0,1fr)_10rem_12rem_auto]" href="{{ .RelPermalink }}">
+    <div class="min-w-0">
+      <h3 class="h5 mb-1 group-hover:underline underline-offset-4">{{ .Title }}</h3>
+      <p class="text-[15px] text-gray-600 dark:text-gray-300">{{ .Params.funder }}</p>
+    </div>
+    <p class="col-start-1 text-[14px] lg:col-start-2 lg:text-base">{{ T .Params.role }}</p>
+    <div class="col-start-1 text-[14px] tabular-nums md:col-start-2 md:row-span-2 md:row-start-1 md:text-right lg:col-start-3 lg:row-span-1 lg:text-base">
+      <span class="whitespace-nowrap">{{ partial "project-period.html" . }}</span>
+      <span class="ml-2 text-gray-600 dark:text-gray-300 md:ml-0 md:block md:text-sm">
+        {{ if lt (time.Format "2006-01" .Params.end_date) (now.Format "2006-01") }}
+          {{ T "completed" }}
+        {{ else }}
+          {{ T "in_progress" }}
+        {{ end }}
+      </span>
+    </div>
+    <i class="fa-solid fa-chevron-right col-start-2 row-span-3 row-start-1 text-xs text-text-light md:col-start-3 md:row-span-2 lg:col-start-4 lg:row-span-1" aria-hidden="true"></i>
+  </a>
+</li>
