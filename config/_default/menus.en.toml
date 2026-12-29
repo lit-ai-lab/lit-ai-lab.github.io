@@ -30,6 +30,11 @@ weight = 5
 
 [[main]]
 identifier = "collaboration"
-name = "International Collaboration"
+name = "Collaboration"
 url = "/collaboration/"
 weight = 6
+
+[[main]]
+name = "Contact"
+url = "/contact/"
+weight = 7

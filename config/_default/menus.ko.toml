@@ -6,7 +6,7 @@ weight = 1
 
 [[main]]
 identifier = "projects"
-name = "연구과제"
+name = "프로젝트"
 url = "/projects/"
 weight = 2
 
@@ -33,3 +33,8 @@ identifier = "collaboration"
 name = "국제 협력"
 url = "/collaboration/"
 weight = 6
+
+[[main]]
+name = "연락처"
+url = "/contact/"
+weight = 7

@@ -98,25 +98,18 @@ path = "github.com/gethugothemes/hugo-modules/seo-tools/google-tag-manager"
 [[imports]]
 path = "github.com/hugomods/mermaid"
 
-# Only mount active sections. Former blog posts, demo pages and superseded
-# project descriptions remain in Git but cannot appear in feeds or search.
-
+# Keep the examples, former blog and earlier projects out of the site and search.
 [[mounts]]
 source = "content/english"
 target = "content"
 lang = "en"
-includeFiles = [
-  "_index.md", "projects/_index.md", "publications/_index.md",
-  "people/_index.md", "collaboration/_index.md", "contact/_index.md",
-  "news/**"
+excludeFiles = [
+  "about/**", "pages/elements.md", "sections/testimonial.md", "authors/**",
+  "blog/**", "projects/dfexpert.md", "projects/digital-evidence.md"
 ]
 
 [[mounts]]
 source = "content/korean"
 target = "content"
 lang = "ko"
-includeFiles = [
-  "_index.md", "projects/_index.md", "publications/_index.md",
-  "people/_index.md", "collaboration/_index.md", "contact/_index.md",
-  "news/**"
-]
+excludeFiles = ["blog/**"]

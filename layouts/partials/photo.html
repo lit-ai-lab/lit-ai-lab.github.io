@@ -1,24 +1,27 @@
-{{/* Add portraits to assets/people/<id>.jpg and partner photos to assets/partners/<id>-01.jpg. */}}
+{{/* Portraits go in assets/people/<id>.jpg, partner galleries in assets/partners/<id>-01.jpg. */}}
 {{ $gallery := eq .group "partners" }}
-{{ $glob := printf "%s/%s%s.{jpg,jpeg,png,webp}" .group .id (cond $gallery "*" "") }}
+{{ $glob := printf "%s/%s%s.{jpg,jpeg,png,webp}" .group .id (cond $gallery "-*" "") }}
 {{ $photos := resources.Match $glob }}
-<figure class="photo {{ .group }}-photo" data-slot="{{ .id }}" aria-label="{{ .name }}">
-  <div class="fallback">{{ partial (printf "drawings/%s.html" (cond $gallery .id "portrait")) . }}</div>
-  {{ range $i, $file := $photos }}
-    {{ $sized := $file.Fit "1100x1100 webp q87" }}
-    <img src="{{ $sized.RelPermalink }}" alt="{{ $.name }}" {{ if $i }}hidden{{ end }}>
-  {{ end }}
-  {{ if or $gallery hugo.IsServer }}
-  <div class="gallery-controls" hidden>
-    <button type="button" aria-label="{{ T "prev" }}" data-delta="-1">‹</button><output></output>
-    <button type="button" aria-label="{{ T "next" }}" data-delta="1">›</button>
-  </div>
-  {{ end }}
-  {{ if hugo.IsServer }}
-    <label class="add-photo" title="{{ T "upload" }}">
-      <input type="file" aria-label="{{ .name }} · {{ T "upload" }}" accept="image/png,image/jpeg,image/webp" {{ if $gallery }}multiple{{ end }}>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h4l2-3h4l2 3h4q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 2-2Z"/><circle cx="12" cy="13" r="4"/></svg>
-    </label>
-    <button type="button" class="clear-photo" hidden aria-label="{{ T "clear" }}">×</button>
-  {{ end }}
-</figure>
+{{ $class := cond $gallery "mx-auto mt-4 rounded w-full h-48 object-cover" "mx-auto mb-6 rounded w-[120px] h-[120px] object-cover" }}
+{{ if or $photos hugo.IsServer }}
+  <figure class="photo" data-slot="{{ .id }}" data-image-class="{{ $class }}" aria-label="{{ .name }}">
+    {{ range $i, $file := $photos }}
+      {{ $sized := $file.Fit "1100x1100 webp q87" }}
+      <img class="{{ $class }}" src="{{ $sized.RelPermalink }}" alt="{{ $.name }}" {{ if $i }}hidden{{ end }}>
+    {{ end }}
+    {{ if $gallery }}
+      <div class="gallery-controls mt-3" hidden>
+        <button type="button" aria-label="{{ T "prev" }}" data-delta="-1">‹</button>
+        <output class="mx-4"></output>
+        <button type="button" aria-label="{{ T "next" }}" data-delta="1">›</button>
+      </div>
+    {{ end }}
+    {{ if hugo.IsServer }}
+      <label class="inline-block cursor-pointer my-3 px-3 py-1 rounded border border-border dark:border-darkmode-border focus-within:ring" title="{{ T "upload" }}">
+        <input class="sr-only" type="file" aria-label="{{ .name }} · {{ T "upload" }}" accept="image/png,image/jpeg,image/webp" {{ if $gallery }}multiple{{ end }}>
+        <i class="fa-solid fa-camera" aria-hidden="true"></i>
+      </label>
+      <button type="button" class="clear-photo ml-2" hidden aria-label="{{ T "clear" }}">×</button>
+    {{ end }}
+  </figure>
+{{ end }}

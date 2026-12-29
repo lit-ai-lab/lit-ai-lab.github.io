@@ -1,3 +1,5 @@
 {{ $format := cond .Params.month_only "2006.01" "2006.01.02" }}
-<time datetime="{{ .Date.Format (cond .Params.month_only "2006-01" "2006-01-02") }}">{{ .Date.Format $format }}</time>
-<span class="kind {{ .Params.story_type }}">{{ T .Params.story_type }}</span>
+<p class="mb-4 text-sm">
+  <time datetime="{{ .Date.Format (cond .Params.month_only "2006-01" "2006-01-02") }}">{{ .Date.Format $format }}</time>
+  · {{ T .Params.story_type }}
+</p>

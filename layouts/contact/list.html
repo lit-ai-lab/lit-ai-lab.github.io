@@ -1,8 +1,15 @@
 {{ define "main" }}
-<div class="wrap content contact">
- <h2>Logic &amp; Intelligent Technology Lab</h2>
- <p>{{ T "affiliation" }}</p>
- <address>{{ T "address" }}</address>
- <a href="mailto:sungmi.park@hallym.ac.kr">sungmi.park@hallym.ac.kr</a>
-</div>
-{{ end }}
+  {{ partial "page-header" . }}
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-8 text-center">
+          <div class="content mb-8">
+            {{ .Content }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }} 

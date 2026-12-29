@@ -18,7 +18,7 @@ logo_text = "LIT AI Lab"
 # navbar fixed to top
 navbar_fixed = true
 # theme-mode
-theme_switcher = false
+theme_switcher = true
 theme_default = "system" # available options [light/dark/system]
 # Main Sections
 mainSections = ["news"]
@@ -47,10 +47,10 @@ link = "contact"
 # search
 # search module: https://github.com/gethugothemes/hugo-modules/tree/master/search
 [search]
-enable = false
+enable = true
 primary_color = "#121212"
-include_sections = ["news"]
-show_image = true
+include_sections = ["news", "projects"]
+show_image = false
 show_description = true
 show_tags = true
 show_categories = true
@@ -69,7 +69,7 @@ keywords = ["AI", "LIT Lab", "Digital Forensics", "Cybercrime", "LegalTech", "Ma
 description = "LIT AI Lab focuses on research and development in Automated Decision Making, integrating Logic, Law, and Intelligent Technology. We specialize in Digital Forensics, Cybercrime Investigation, and LegalTech."
 author = "LIT AI Lab"
 twitter = "lit_ai_lab"
-image = "images/og-image.png"
+image = "images/fulllogo_transparent_nobuffer.png"
 
 
 # site verifications

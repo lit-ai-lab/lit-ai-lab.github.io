@@ -12,17 +12,8 @@ search_initial_message: 검색어를 입력하세요...
 search_navigate: 이동
 search_select: 선택
 search_close: 닫기
-menu: 메뉴
-skip: 본문 바로가기
-languages: 언어
 affiliation: 한림대학교 소프트웨어학부
-address: 강원특별자치도 춘천시 한림대학길 1 한림대학교 (24252)
-contact: 연락처
-view_projects: 연구과제 보기
 publications: 논문 보기
-areas: 연구 분야
-latest: 최신 소식
-more: 소식 전체 보기
 external: 외부 연구과제
 internal: 교내 연구과제
 pi: 연구책임자
@@ -44,4 +35,10 @@ prev: 이전 사진
 next: 다음 사진
 upload: 이 브라우저에서 사진 미리보기
 clear: 사진 미리보기 지우기
-not_found: 페이지를 찾을 수 없습니다.
+in_progress: 진행 중
+completed: 종료
+details: 자세히 보기
+funder: 지원기관
+period: 연구 기간
+role: 참여 구분
+sources: 관련 자료

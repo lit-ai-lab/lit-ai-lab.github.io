@@ -1,0 +1,4 @@
+{{ $format := cond (eq .Lang "ko") "2006.01" "Jan 2006" }}
+<time datetime="{{ time.Format "2006-01" .Params.start_date }}">{{ time.Format $format .Params.start_date }}</time>
+{{ T "to" }}
+<time datetime="{{ time.Format "2006-01" .Params.end_date }}">{{ time.Format $format .Params.end_date }}</time>

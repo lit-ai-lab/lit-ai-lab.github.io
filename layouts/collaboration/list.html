@@ -1,15 +1,25 @@
 {{ define "main" }}
-<div class="wrap content partners trio">
-  {{ range site.Data.lab.partners }}
-    <article>
-      <div class="partner-logo"><img src="{{ printf "brand/%s" .logo | relURL }}" alt="{{ .university }}"></div>
-      <span class="country">{{ index .country $.Lang }}</span>
-      <h2>{{ .university }}</h2>
-      <div class="lab"><strong>{{ .acronym }}</strong><p>{{ .unit }}</p></div>
-      <h3>{{ .partners }}</h3>
-      <p>{{ index .area $.Lang }}</p>
-      {{ partial "photo.html" (dict "id" .id "name" .university "group" "partners") }}
-    </article>
-  {{ end }}
-</div>
+  {{ partial "page-header" . }}
+  <section class="section">
+    <div class="container">
+      <div class="row gy-4">
+        {{ range site.Data.lab.partners }}
+          <div class="md:col-6 lg:col-4">
+            <article class="bg-light dark:bg-darkmode-light rounded p-8 text-center h-full">
+              <div class="bg-white rounded mb-6 p-4">
+                <img class="mx-auto h-24 w-full object-contain" src="{{ printf "brand/%s" .logo | relURL }}" alt="{{ .university }}">
+              </div>
+              <h4 class="mb-3">{{ .university }}</h4>
+              <p class="mb-4">{{ index .country $.Lang }}</p>
+              <p class="mb-4"><strong>{{ .acronym }}</strong><br>{{ .unit }}</p>
+              <p class="mb-4"><strong>{{ .partners }}</strong></p>
+              <p>{{ index .area $.Lang }}</p>
+              {{ partial "photo.html" (dict "id" .id "name" .university "group" "partners") }}
+            </article>
+          </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+  {{ with resources.Get "js/photos.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
 {{ end }}

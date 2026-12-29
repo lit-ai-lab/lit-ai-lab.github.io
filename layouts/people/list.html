@@ -1,27 +1,34 @@
 {{ define "main" }}
-<div class="wrap content people">
-  <section class="pi">
-    <h2>{{ T "investigator" }}</h2>
-    {{ partial "photo.html" (dict "id" "sungmi" "name" "Sungmi Park" "group" "people") }}
-    <div>
-      <h3>{{ if eq .Lang "ko" }}박성미{{ else }}Sungmi Park, Ph.D.{{ end }}</h3>
-      <p>{{ if eq .Lang "ko" }}Sungmi Park, Ph.D.{{ else }}박성미{{ end }}</p>
-      <p>{{ T "professor" }}<br>{{ T "school" }}</p>
-      <a href="mailto:sungmi.park@hallym.ac.kr">sungmi.park@hallym.ac.kr</a>
-      <a href="https://orcid.org/0000-0003-2265-3013">ORCID {{ partial "arrow.html" . }}</a>
+  {{ partial "page-header" . }}
+  <section class="section">
+    <div class="container">
+      <h2 class="h3 mb-6">{{ T "investigator" }}</h2>
+      <div class="row mb-14">
+        <div class="lg:col-4 md:col-6">
+          <article class="bg-light dark:bg-darkmode-light rounded p-8 text-center">
+            {{ partial "photo.html" (dict "id" "sungmi" "name" "Sungmi Park" "group" "people") }}
+            <h4 class="mb-3">{{ if eq .Lang "ko" }}박성미{{ else }}Sungmi Park, Ph.D.{{ end }}</h4>
+            <p class="mb-4">{{ T "professor" }}<br>{{ T "school" }}</p>
+            <ul class="social-icons">
+              <li><a href="mailto:sungmi.park@hallym.ac.kr" aria-label="sungmi.park@hallym.ac.kr"><i class="fa-solid fa-envelope"></i></a></li>
+              <li><a href="https://orcid.org/0000-0003-2265-3013" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+      <h2 class="h3 mb-6">{{ T "researchers" }}</h2>
+      <div class="row gy-4">
+        {{ range site.Data.lab.researchers }}
+          <div class="md:col-6 lg:col-4">
+            <article class="bg-light dark:bg-darkmode-light rounded p-8 text-center">
+              {{ partial "photo.html" (dict "id" .id "name" .name.en "group" "people") }}
+              <h4 class="mb-3">{{ index .name $.Lang }}</h4>
+              <p>{{ if eq $.Lang "en" }}{{ .name.ko }}{{ else }}{{ .name.en }}{{ end }}</p>
+            </article>
+          </div>
+        {{ end }}
+      </div>
     </div>
   </section>
-  <section>
-    <h2>{{ T "researchers" }}</h2>
-    <div class="roster">
-      {{ range site.Data.lab.researchers }}
-      <article>
-        {{ partial "photo.html" (dict "id" .id "name" .name.en "group" "people") }}
-        <h3>{{ index .name $.Lang }}</h3>
-        <p lang="{{ if eq $.Lang "en" }}ko{{ else }}en{{ end }}">{{ if eq $.Lang "en" }}{{ .name.ko }}{{ else }}{{ .name.en }}{{ end }}</p>
-      </article>
-      {{ end }}
-    </div>
-  </section>
-</div>
+  {{ with resources.Get "js/photos.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
 {{ end }}

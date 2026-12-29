@@ -1,8 +1,15 @@
 {{ define "main" }}
-<div class="wrap content news">
-  {{ range .RegularPages.ByDate.Reverse.GroupByDate "2006" }}
-    <section><h2>{{ .Key }}</h2>
-    {{ range .Pages }}{{ partial "news-row.html" . }}{{ end }}</section>
-  {{ end }}
-</div>
+  {{ partial "page-header" . }}
+  <section class="section">
+    <div class="container">
+      <div class="row">
+        {{ range .RegularPages.ByDate.Reverse }}
+          <article class="md:col-6 lg:col-4 mb-14">
+            {{ partial "news-meta.html" . }}
+            {{ partial "components/blog-card" . }}
+          </article>
+        {{ end }}
+      </div>
+    </div>
+  </section>
 {{ end }}
