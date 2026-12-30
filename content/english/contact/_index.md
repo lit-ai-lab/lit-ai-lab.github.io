@@ -18,6 +18,6 @@ Gangwon-do, South Korea 24252
 
 ## 🔬 Research Areas
 
-- Legal reasoning
-- Cybercrime and AI agents
-- AI safety and assurance
+- Agentic Reasoning
+- Multi-Agent Simulation
+- AI Safety and Assurance

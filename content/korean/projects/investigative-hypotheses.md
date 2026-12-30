@@ -3,7 +3,7 @@ title: 수사 증거 추론 고도화를 위한 전문가 지식 기반 다중 �
 date: '2026-03-01'
 weight: 1
 funding: external
-funder: 한국연구재단 · 신진연구 유형 B
+funder: 한국연구재단
 role: pi
 start_date: '2026-03-01'
 end_date: '2031-02-01'

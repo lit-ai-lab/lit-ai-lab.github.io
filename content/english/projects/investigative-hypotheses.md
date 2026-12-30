@@ -3,7 +3,7 @@ title: Testing Investigative Hypotheses with Multiple AI Agents and Expert Knowl
 date: '2026-03-01'
 weight: 1
 funding: external
-funder: National Research Foundation of Korea · Early Career Research, Type B
+funder: National Research Foundation of Korea
 role: pi
 start_date: '2026-03-01'
 end_date: '2031-02-01'
