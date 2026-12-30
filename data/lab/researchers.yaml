@@ -2,29 +2,34 @@
   name:
     en: Jee Won Park
     ko: 박지원
+  level: phd
   github: https://github.com/
   linkedin: https://www.linkedin.com/
 - id: daon
   name:
     en: Daon Choi
     ko: 최다온
+  level: master
   github: https://github.com/
   linkedin: https://www.linkedin.com/
 - id: junhwa
   name:
     en: Junhwa Yeom
     ko: 염준화
+  level: undergrad
   github: https://github.com/
   linkedin: https://www.linkedin.com/
 - id: minkyeong
   name:
     en: Minkyeong Kim
     ko: 김민경
+  level: master
   github: https://github.com/
   linkedin: https://www.linkedin.com/
 - id: eunsu
   name:
     en: Eunsu Lee
     ko: 이은수
+  level: master
   github: https://github.com/
   linkedin: https://www.linkedin.com/
