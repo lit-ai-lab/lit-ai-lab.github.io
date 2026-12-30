@@ -6,7 +6,7 @@
       <div class="row mb-14">
         <div class="lg:col-4 md:col-6">
           <article class="bg-light dark:bg-darkmode-light rounded p-8 text-center">
-            {{ partial "photo.html" (dict "id" "sungmi" "name" "Sungmi Park" "group" "people") }}
+            {{ partial "photo.html" (dict "id" "sungmi" "name" (cond (eq .Lang "ko") "박성미" "Sungmi Park") "group" "people") }}
             <h4 class="mb-3">{{ if eq .Lang "ko" }}박성미{{ else }}Sungmi Park, Ph.D.{{ end }}</h4>
             <p class="mb-4">{{ T "professor" }}<br>{{ T "school" }}</p>
             <ul class="social-icons">
@@ -23,9 +23,12 @@
             {{ range . }}
               <div class="md:col-6 lg:col-4">
                 <article class="bg-light dark:bg-darkmode-light rounded p-8 text-center">
-                  {{ partial "photo.html" (dict "id" .id "name" .name.en "group" "people") }}
+                  {{ partial "photo.html" (dict "id" .id "name" (index .name $.Lang) "group" "people") }}
                   <h4 class="mb-3">{{ index .name $.Lang }}</h4>
-                  <p>{{ if eq $.Lang "en" }}{{ .name.ko }}{{ else }}{{ .name.en }}{{ end }}</p>
+                  <ul class="social-icons">
+                    <li><a href="{{ .github }}" aria-label="{{ index .name $.Lang }} GitHub"><i class="fa-brands fa-github"></i></a></li>
+                    <li><a href="{{ .linkedin }}" aria-label="{{ index .name $.Lang }} LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                  </ul>
                 </article>
               </div>
             {{ end }}
