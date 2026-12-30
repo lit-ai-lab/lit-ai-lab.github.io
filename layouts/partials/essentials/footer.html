@@ -1,22 +1,24 @@
-<footer class="bg-light dark:bg-darkmode-light">
-  <div class="mx-auto flex max-w-[1320px] items-center justify-between gap-1 whitespace-nowrap px-2 py-6 text-[clamp(10.5px,3.4vw,14px)] sm:gap-2 sm:px-4 sm:text-[clamp(12px,1.84vw,16px)]">
-    <div class="flex items-center gap-2 font-semibold text-text-light dark:text-darkmode-text-light [&_img]:size-5 sm:[&_img]:size-6 md:[&_img]:size-8">
-      {{ partial "footer-icon" . }}
-      <span class="hidden sm:inline sm:text-[clamp(13px,2.08vw,24px)]">Logic, Law and Intelligent Technology</span>
-    </div>
-    <span>{{ site.Params.copyright }}</span>
-    {{ with site.Params.footer_email }}
-      <a class="hover:underline" href="mailto:{{ . }}">{{ . }}</a>
-    {{ end }}
-    <ul class="flex items-center gap-1 sm:gap-2 lg:gap-4">
-      {{ range site.Data.social.main }}
-        <li>
-          <a class="flex size-[22px] items-center justify-center rounded-sm bg-primary text-white dark:bg-darkmode-primary dark:text-text-dark sm:size-[30px] lg:size-9"
-             href="{{ .link | safeURL }}" target="_blank" rel="nofollow noopener" aria-label="{{ .name }}">
-            <i class="{{ .icon }}" aria-hidden="true"></i>
-          </a>
-        </li>
+<footer class="border-t border-border text-[15px] dark:border-darkmode-border">
+  <div class="container flex flex-col gap-6 py-9 md:flex-row md:items-end md:justify-between">
+    <div>
+      {{ with resources.Get "images/wordmark.png" }}
+        <img class="mb-4 h-auto w-[112px] dark:hidden" src="{{ .RelPermalink }}" alt="LIT AI Lab" width="{{ .Width }}" height="{{ .Height }}">
       {{ end }}
-    </ul>
+      {{ with resources.Get "images/wordmark-dark.png" }}
+        <img class="mb-4 hidden h-auto w-[112px] dark:block" src="{{ .RelPermalink }}" alt="LIT AI Lab" width="{{ .Width }}" height="{{ .Height }}">
+      {{ end }}
+      <p>{{ T "lab_name" }}</p>
+      <p>{{ T "address" }}</p>
+    </div>
+    <div class="md:text-right">
+      <ul class="mb-1 flex flex-wrap gap-x-5 gap-y-1 md:justify-end">
+        {{ with site.Params.footer_email }}
+          <li><a class="hover:underline" href="mailto:{{ . }}">{{ . }}</a></li>
+        {{ end }}
+        <li><a class="hover:underline" href="https://github.com/lit-ai-lab" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a class="hover:underline" href="https://www.hallym.ac.kr/" target="_blank" rel="noopener">{{ T "university" }}</a></li>
+      </ul>
+      <p>{{ site.Params.copyright }}</p>
+    </div>
   </div>
 </footer>

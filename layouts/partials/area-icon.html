@@ -1,0 +1,8 @@
+{{ $icons := dict
+  "reasoning" (dict "class" "text-[#7723d3] dark:text-[#ab78f5]" "path" `<path d="M25 10v7m-18 8v-6q0-2 2-2h32q2 0 2 2v6M25 17v8M7 32v5h13m10 0h13v-5"/><rect x="18" y="2" width="14" height="9" rx="2"/><circle cx="7" cy="28" r="4"/><circle cx="43" cy="28" r="4"/><path d="m25 25 6 6-6 6-6-6z"/>`)
+  "agents" (dict "class" "text-[#1566a7] dark:text-[#71c9ff]" "path" `<path d="M7 32a15 15 0 1 1 20 2H17l-9 6 1-7Z"/><path d="M10 20h3l2-6 3 12 3-9 2 3h3m8-8a13 13 0 0 1 8 22l2 6-9-5h-4"/>`)
+  "safety" (dict "class" "text-[#b42c70] dark:text-[#ff98c2]" "path" `<path d="m24 2 16 6v11c0 11-8 18-16 22C16 37 8 30 8 19V8Z"/><path d="m17 21 5 5 10-11M14 12l10-4 5 2"/>`)
+}}
+{{ with index $icons . }}
+  <svg class="-ml-1 h-9 w-[41px] {{ .class }}" viewBox="0 0 50 44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ .path | safeHTML }}</svg>
+{{ end }}

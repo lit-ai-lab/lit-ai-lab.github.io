@@ -1,17 +1,21 @@
 <li class="border-b border-border dark:border-darkmode-border">
-  <a class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-5 gap-y-2 py-5 md:grid-cols-[minmax(0,1fr)_11rem_auto] lg:grid-cols-[minmax(0,1fr)_10rem_12rem_auto]" href="{{ .RelPermalink }}">
+  <a class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-5 gap-y-2 py-5 md:grid-cols-[minmax(0,1fr)_11rem_auto] lg:grid-cols-[minmax(0,1fr)_15rem_12rem_auto]" href="{{ .RelPermalink }}">
     <div class="min-w-0">
       <h3 class="h5 mb-1 group-hover:underline underline-offset-4">{{ .Title }}</h3>
-      <p class="text-[15px] text-gray-600 dark:text-gray-300">{{ .Params.funder }}</p>
+      <p class="text-[15px] text-gray-600 dark:text-gray-300">{{ T .Params.role }}</p>
     </div>
-    <p class="col-start-1 text-[14px] lg:col-start-2 lg:text-base">{{ T .Params.role }}</p>
+    {{ $funder := split .Params.funder " · " }}
+    <p class="col-start-1 text-[14px] lg:col-start-2 lg:text-base">
+      {{ index $funder 0 }}
+      {{ with index $funder 1 }}<span class="ml-2 text-gray-600 dark:text-gray-300 lg:ml-0 lg:block lg:text-sm">{{ . }}</span>{{ end }}
+    </p>
     <div class="col-start-1 text-[14px] tabular-nums md:col-start-2 md:row-span-2 md:row-start-1 md:text-right lg:col-start-3 lg:row-span-1 lg:text-base">
       <span class="whitespace-nowrap">{{ partial "project-period.html" . }}</span>
-      <span class="ml-2 text-gray-600 dark:text-gray-300 md:ml-0 md:block md:text-sm">
+      <span class="ml-2 md:ml-0 md:mt-1.5 md:block">
         {{ if lt (time.Format "2006-01" .Params.end_date) (now.Format "2006-01") }}
-          {{ T "completed" }}
+          <span class="inline-block whitespace-nowrap rounded-full bg-gray-100 px-2.5 py-0.5 text-[13px] text-gray-600 dark:bg-white/10 dark:text-gray-300">{{ T "completed" }}</span>
         {{ else }}
-          {{ T "in_progress" }}
+          <span class="inline-block whitespace-nowrap rounded-full bg-[#7723d3]/10 px-2.5 py-0.5 text-[13px] text-[#5f1cab] dark:bg-[#b388f0]/20 dark:text-[#d9c2fa]">{{ T "in_progress" }}</span>
         {{ end }}
       </span>
     </div>

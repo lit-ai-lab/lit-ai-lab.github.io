@@ -2,15 +2,15 @@
 # favicon module: https://github.com/gethugothemes/hugo-modules/tree/master/images#favicon-implementation
 favicon = "images/favicon.png"
 # logo module: https://github.com/gethugothemes/hugo-modules/tree/master/images#logo-implementation
-logo = "images/fulllogo_transparent_nobuffer.png"
-logo_darkmode = "images/grayscale_transparent_nobuffer.png"
+logo = "images/wordmark.png"
+logo_darkmode = "images/wordmark-dark.png"
 # footer logo
 footer_logo = "images/icononly_transparent_nobuffer.png"
 footer_logo_darkmode = "images/grayscale_icononly_transparent_nobuffer.png"
 # use `px` or `x` with logo_width, example: "100px".
 # Note: logo_width is not work with .svg file
 logo_width = "160px"
-logo_height = "32px"
+logo_height = "19px"
 # if logo_webp set false, will not generate WEBP version of logo | default is true
 logo_webp = true
 # logo text will only show when logo is missing.
@@ -30,7 +30,7 @@ google_adsense = ""     # example: ca-pub-xxxxxxxxxxxxxxxx
 # custom script on header, example: custom_script= "<script>console.log(\"Hello World\")</script>"
 custom_script = ""
 # copyright
-copyright = "2026@LIT AI LAB"
+copyright = "© 2026 LIT AI Lab"
 footer_email = "sungmi.park@hallym.ac.kr"
 
 # Preloader
