@@ -1,15 +1,30 @@
 {{ define "main" }}
   {{ partial "page-header" . }}
-
+  {{ $row := "grid gap-y-1 border-b border-border py-6 dark:border-darkmode-border md:grid-cols-[12rem_minmax(0,1fr)]" }}
+  {{ $link := "underline underline-offset-4 decoration-gray-300 hover:decoration-current" }}
   <section class="section-sm">
     <div class="container">
-      <div class="row justify-center">
-        <div class="lg:col-8 text-center">
-          <div class="content mb-8">
-            {{ .Content }}
-          </div>
+      <dl class="border-t border-border dark:border-darkmode-border">
+        <div class="{{ $row }}">
+          <dt class="text-[14px] md:text-base text-gray-600 dark:text-gray-300">{{ T "lab" }}</dt>
+          <dd class="text-base md:text-lg text-text-dark dark:text-darkmode-text-dark">{{ T "lab_name" }}</dd>
         </div>
-      </div>
+        <div class="{{ $row }}">
+          <dt class="text-[14px] md:text-base text-gray-600 dark:text-gray-300">{{ T "email" }}</dt>
+          <dd class="text-base md:text-lg text-text-dark dark:text-darkmode-text-dark"><a class="{{ $link }}" href="mailto:sungmi.park@hallym.ac.kr">sungmi.park@hallym.ac.kr</a></dd>
+        </div>
+        <div class="{{ $row }}">
+          <dt class="text-[14px] md:text-base text-gray-600 dark:text-gray-300">{{ T "address_label" }}</dt>
+          <dd class="text-base md:text-lg text-text-dark dark:text-darkmode-text-dark">
+            {{ T "address" }}<br>{{ T "school" }}
+            <a class="mt-2 block w-fit text-base {{ $link }}" href="{{ T "map_url" }}">{{ T "map" }}</a>
+          </dd>
+        </div>
+        <div class="{{ $row }}">
+          <dt class="text-[14px] md:text-base text-gray-600 dark:text-gray-300">GitHub</dt>
+          <dd class="text-base md:text-lg text-text-dark dark:text-darkmode-text-dark"><a class="{{ $link }}" href="https://github.com/lit-ai-lab">github.com/lit-ai-lab</a></dd>
+        </div>
+      </dl>
     </div>
   </section>
-{{ end }} 
+{{ end }}
