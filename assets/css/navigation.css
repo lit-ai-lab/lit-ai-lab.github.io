@@ -69,10 +69,20 @@
   }
 }
 
-/* Keep the seven lab links and theme controls on one line at laptop widths. */
+/* Keep the lab links and theme controls on one line at laptop widths. */
 @media (min-width: 64rem) and (max-width: 79.999rem) {
   .navbar-nav .nav-link {
     padding-inline: 0.2rem;
+    font-size: 0.875rem;
+  }
+  .navbar-nav > li {
+    margin-inline: 0 0.25rem !important;
+  }
+}
+
+@media (min-width: 80rem) {
+  .navbar-nav > li {
+    margin-inline: 0 1.25rem !important;
   }
 }
 
