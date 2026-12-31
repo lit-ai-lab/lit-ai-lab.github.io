@@ -1,0 +1,28 @@
+{{ define "main" }}
+  {{ $system := index (where site.Data.lab.systems "name" .Params.system) 0 }}
+  {{ $image := (resources.Get (printf "images/systems/%s" $system.image)).Fit "1800x1800 webp q88" }}
+  {{ partial "page-header" . }}
+  <section class="section-sm">
+    <div class="container">
+      <article class="mx-auto max-w-[920px]">
+        <p class="text-gray-600 dark:text-gray-300">{{ $system.full }}
+          {{ if $system.ended }}<span class="ml-1 inline-block whitespace-nowrap rounded-full bg-gray-100 px-2.5 py-0.5 text-[13px] text-gray-600 dark:bg-white/10 dark:text-gray-300">{{ T "completed" }}</span>{{ end }}
+        </p>
+        <p class="mt-3 text-pretty text-lg">{{ index $system.text .Lang }}</p>
+        <figure class="mt-8">
+          <img class="w-full border border-border dark:border-darkmode-border" src="{{ $image.RelPermalink }}" alt="{{ index $system.caption .Lang }}" width="{{ $image.Width }}" height="{{ $image.Height }}">
+          <figcaption class="mt-2 text-sm text-gray-600 dark:text-gray-300">{{ index $system.caption .Lang }}</figcaption>
+        </figure>
+        {{ with $system.links }}
+          <h2 class="h5 mb-2 mt-10">{{ T "papers" }}</h2>
+          <ul class="space-y-1">
+            {{ range . }}
+              <li><a class="text-[#7723d3] underline-offset-4 hover:underline dark:text-[#c9a4ff]" href="{{ .url }}">{{ .label }}</a></li>
+            {{ end }}
+          </ul>
+        {{ end }}
+        <p class="mt-12 border-t border-border pt-5 dark:border-darkmode-border"><a class="underline-offset-4 hover:underline" href="{{ "systems/" | relLangURL }}">{{ T "all_systems" }}</a></p>
+      </article>
+    </div>
+  </section>
+{{ end }}

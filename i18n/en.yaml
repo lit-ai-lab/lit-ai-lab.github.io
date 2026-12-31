@@ -6,7 +6,7 @@ categories: Categories
 tags: Tags
 toc: Table of Contents
 share: Share
-search_input_placeholder: Search projects and news...
+search_input_placeholder: Search projects, systems, and news...
 search_no_results: No results for
 search_initial_message: Type something to search..
 search_navigate: to navigate
@@ -54,3 +54,8 @@ map: "View map"
 map_url: "https://www.google.com/maps/search/?api=1&query=Hallym+University"
 grant_title: "Title"
 status: "Status"
+all_systems: "All systems"
+papers: "Papers"
+group_research: "Research"
+group_education: "Education"
+group_lab: "Lab Operations"

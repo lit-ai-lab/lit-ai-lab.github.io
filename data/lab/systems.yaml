@@ -1,4 +1,12 @@
+# One entry makes a card on the systems page and a detail page in both languages.
+# The order here is the order on the page. Put the image in assets/images/systems (about 7:4).
+# group: research, education or lab. Shown only when "grouped: true" is set in content/*/systems/_index.md.
+# ended: true adds the "종료 / Completed" tag. links is optional.
 - name: ALEX
+  group: research
+  summary:
+    ko: 형사사건의 유무죄 논거와 반박을 생성하는 논증 시스템
+    en: Generates arguments and rebuttals for criminal cases
   image: alex.png
   full: Argumentation system for Legal Explanations
   text:
@@ -11,6 +19,10 @@
   - label: Artificial Intelligence and Law, 2025
     url: https://doi.org/10.1007/s10506-025-09432-2
 - name: VishBox
+  group: research
+  summary:
+    ko: AI 에이전트끼리 주고받는 보이스피싱 대화 시뮬레이션
+    en: Simulates voice phishing calls between AI agents
   image: vishbox.png
   full: Voice Phishing Simulation Framework
   text:
@@ -25,6 +37,10 @@
   - label: ACL 2026, Industry Track
     url: https://aclanthology.org/2026.acl-industry.145/
 - name: PBL Studio
+  group: education
+  summary:
+    ko: AI 담당자를 인터뷰하며 배우는 문제 중심 학습 플랫폼
+    en: Problem-based learning through interviews with an AI client
   image: pbl-studio.png
   full: Problem-Based Learning Platform
   text:
@@ -34,6 +50,10 @@
     ko: AI 담당자와의 인터뷰 화면
     en: An interview with an AI client
 - name: Knowledge Hub
+  group: lab
+  summary:
+    ko: 사람과 AI 에이전트가 함께 쓰는 연구실 지식 저장소
+    en: A lab knowledge base shared by people and AI agents
   image: knowledge-hub.png
   full: Shared Knowledge Base for People and Agents
   text:
@@ -43,6 +63,10 @@
     ko: 문서의 연결을 보여 주는 지식 그래프
     en: The graph of linked documents
 - name: AI Office
+  group: lab
+  summary:
+    ko: 연구실의 AI 에이전트와 서버를 보여 주는 가상 사무실
+    en: A virtual office for the lab’s AI agents and servers
   image: ai-office.png
   full: Virtual Office for the Lab’s AI Agents
   text:

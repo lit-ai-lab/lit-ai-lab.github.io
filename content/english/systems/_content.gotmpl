@@ -1,0 +1,10 @@
+{{ range $i, $system := .Site.Data.lab.systems }}
+  {{ $summary := index $system.summary $.Site.Language.Lang }}
+  {{ $.AddPage (dict
+    "path" (urlize $system.name)
+    "title" $system.name
+    "description" $summary
+    "weight" (add $i 1)
+    "params" (dict "title" $system.name "description" $summary "system" $system.name)
+  ) }}
+{{ end }}

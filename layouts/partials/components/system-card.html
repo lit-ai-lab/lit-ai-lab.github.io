@@ -1,0 +1,11 @@
+{{ $system := index (where site.Data.lab.systems "name" .Params.system) 0 }}
+{{ $image := (resources.Get (printf "images/systems/%s" $system.image)).Fit "900x900 webp q86" }}
+<li>
+  <a class="group block" href="{{ .RelPermalink }}">
+    <img class="aspect-[7/4] w-full border border-border object-cover dark:border-darkmode-border" src="{{ $image.RelPermalink }}" alt="" width="{{ $image.Width }}" height="{{ $image.Height }}" loading="lazy">
+    <h2 class="h4 mt-4 underline-offset-4 group-hover:underline">{{ .Title }}
+      {{ if $system.ended }}<span class="ml-1 inline-block whitespace-nowrap rounded-full bg-gray-100 px-2.5 py-0.5 align-middle text-[13px] font-normal text-gray-600 dark:bg-white/10 dark:text-gray-300">{{ T "completed" }}</span>{{ end }}
+    </h2>
+    <p class="mt-1 text-pretty text-text dark:text-darkmode-text">{{ .Description }}</p>
+  </a>
+</li>
