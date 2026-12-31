@@ -6,12 +6,12 @@
         <div class="lg:col-10">
           <div class="content">
             <p>{{ .Description }}</p>
+            {{ .Content }}
             <ul>
               <li><strong>{{ T "funder" }}</strong> · {{ .Params.funder }}</li>
               <li><strong>{{ T "role" }}</strong> · {{ T .Params.role }}</li>
               <li><strong>{{ T "period" }}</strong> · {{ partial "project-period.html" . }}</li>
             </ul>
-            {{ .Content }}
           </div>
         </div>
       </div>

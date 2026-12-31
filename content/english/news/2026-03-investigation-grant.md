@@ -1,11 +1,10 @@
 ---
-title: New NRF grant supports research on testing investigative hypotheses
+title: "Five-year grant of about KRW 700 million for research on investigative hypotheses"
 date: '2026-03-01'
 story_type: lab
 month_only: true
-sources:
-- label: View projects
-  url: /projects/
 ---
 
-Sungmi Park leads this Early Career Research project through February 2031. The team studies how AI agents can use investigators’ expertise to examine competing explanations for the same evidence and challenge each other’s conclusions.
+The National Research Foundation of Korea awarded Sungmi Park’s team approximately KRW 700 million for a five-year project running from March 2026 to February 2031.
+
+The [project]({{< relref "/projects/investigative-hypotheses.md" >}}) explores how AI agents can use forensic expertise to compare competing explanations for the same evidence. The team will examine how the agents revise their conclusions when new evidence emerges.

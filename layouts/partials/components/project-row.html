@@ -2,9 +2,12 @@
   <a class="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-5 gap-y-2 py-5 md:grid-cols-[minmax(0,1fr)_11rem_auto] lg:grid-cols-[minmax(0,1fr)_15rem_12rem_auto]" href="{{ .RelPermalink }}">
     <div class="min-w-0">
       <h3 class="h5 mb-1 group-hover:underline underline-offset-4">{{ .Title }}</h3>
-      <p class="text-[15px] text-gray-600 dark:text-gray-300">{{ T .Params.role }}</p>
+      {{ with .Description }}<p class="text-[15px] leading-relaxed text-gray-600 dark:text-gray-300">{{ . }}</p>{{ end }}
     </div>
-    <p class="col-start-1 text-[14px] lg:col-start-2 lg:text-base">{{ .Params.funder }}</p>
+    <p class="col-start-1 text-[14px] lg:col-start-2 lg:text-base">
+      {{ .Params.funder }}
+      <span class="block text-sm text-gray-600 dark:text-gray-300">{{ T .Params.role }}</span>
+    </p>
     <div class="col-start-1 text-[14px] tabular-nums md:col-start-2 md:row-span-2 md:row-start-1 md:text-right lg:col-start-3 lg:row-span-1 lg:text-base">
       <span class="whitespace-nowrap">{{ partial "project-period.html" . }}</span>
       <span class="ml-2 md:ml-0 md:mt-1.5 md:block">
