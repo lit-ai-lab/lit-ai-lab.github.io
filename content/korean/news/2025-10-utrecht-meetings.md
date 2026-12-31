@@ -1,5 +1,5 @@
 ---
-title: "위트레흐트대 Floris Bex 교수와 연구 미팅 및 교수학습센터 방문"
+title: "위트레흐트대 연구 미팅"
 date: '2025-10-09'
 story_type: lab
 photos:
@@ -11,4 +11,4 @@ photos:
   caption: "위트레흐트대 교수학습센터 방문, 2025년 10월 8일"
 ---
 
-10월 7일과 9일 위트레흐트대에서 Floris Bex 교수와 두 차례 연구 미팅을 가졌습니다. 두 미팅 사이인 8일에는 위트레흐트대 교수학습센터(Centre for Academic Teaching and Learning)를 방문해 관계자들과 만났습니다.
+10월 7일과 9일 위트레흐트대에서 Floris Bex 교수와 두 차례 연구 미팅을 했다. 8일에는 위트레흐트대 교수학습센터(Centre for Academic Teaching and Learning)를 방문해 관계자들과 만났다.

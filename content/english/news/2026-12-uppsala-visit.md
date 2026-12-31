@@ -1,5 +1,5 @@
 ---
-title: "Marie Allen and Moa Lidén visit Hallym for joint research on DNA evidence"
+title: "Research meeting with Uppsala University"
 date: '2026-12-08'
 story_type: lab
 ---

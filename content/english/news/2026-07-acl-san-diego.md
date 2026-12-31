@@ -1,5 +1,5 @@
 ---
-title: "Our team presents VishBox v2 at ACL 2026 in San Diego"
+title: "Oral presentation at ACL 2026"
 date: '2026-07-05'
 story_type: lab
 photos:

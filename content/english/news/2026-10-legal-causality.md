@@ -1,7 +1,12 @@
 ---
-title: Knowledge-Based Systems publishes our study on causal reasoning in legal AI
+title: "Paper in Knowledge-Based Systems"
 date: '2026-10-09'
 story_type: lab
+photos:
+- file: leet-arg-fig1.jpg
+  alt: "LEET-Arg breaks down questions into statements to compare model answers and reasoning with official explanations."
+  caption: "Figure 1. LEET-Arg evaluation procedure (Knowledge-Based Systems, 2026)"
+  figure: true
 sources:
 - label: Read the paper
   url: https://doi.org/10.1016/j.knosys.2026.116625
