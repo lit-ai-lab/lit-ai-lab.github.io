@@ -1,5 +1,5 @@
 ---
-title: "Research meetings at Utrecht University"
+title: "Research meetings with Floris Bex and a visit to Utrecht’s teaching centre"
 date: '2025-10-09'
 story_type: lab
 photos:

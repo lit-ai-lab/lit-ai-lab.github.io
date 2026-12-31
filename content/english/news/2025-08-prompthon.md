@@ -1,5 +1,5 @@
 ---
-title: "Overall Excellence Award at the Gangwon Prompthon"
+title: "Our students win the Overall Excellence Award at the Gangwon Prompthon"
 date: '2025-08-27'
 story_type: lab
 photos:

@@ -1,5 +1,5 @@
 ---
-title: "Five-year NRF grant"
+title: "Five-year grant of about KRW 700 million for research on investigative hypotheses"
 date: '2026-03-01'
 story_type: lab
 ---

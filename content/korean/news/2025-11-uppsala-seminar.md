@@ -1,5 +1,5 @@
 ---
-title: "웁살라대 공동 세미나"
+title: 스웨덴 웁살라대와 AI 기반 범죄수사 및 과학수사 세미나 개최
 date: '2025-11-05'
 story_type: press
 photos:

@@ -1,5 +1,5 @@
 ---
-title: "위트레흐트대 법학팀 미팅"
+title: "위트레흐트대 법학 연구진과 한국 공공부문의 법률 AI 활용 논의"
 date: '2025-10-06'
 story_type: lab
 photos:

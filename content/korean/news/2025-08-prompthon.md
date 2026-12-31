@@ -1,5 +1,5 @@
 ---
-title: "강원 프롬프톤 종합우수상 수상"
+title: "강원 SW페스티벌 프롬프톤 종합우수상 수상"
 date: '2025-08-27'
 story_type: lab
 photos:

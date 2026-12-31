@@ -1,5 +1,5 @@
 ---
-title: "Knowledge-Based Systems 논문 게재"
+title: 법률 인과추론 평가 연구, Knowledge-Based Systems 게재
 date: '2026-10-09'
 story_type: lab
 photos:

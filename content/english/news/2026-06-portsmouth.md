@@ -1,5 +1,5 @@
 ---
-title: "Research meeting at the University of Portsmouth"
+title: "VishBox presentation and research meeting with Vas Karagiannopoulos in Portsmouth"
 date: '2026-06-17'
 story_type: lab
 photos:

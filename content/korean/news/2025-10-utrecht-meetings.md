@@ -1,5 +1,5 @@
 ---
-title: "위트레흐트대 연구 미팅"
+title: "위트레흐트대 Floris Bex 교수와 연구 미팅 및 교수학습센터 방문"
 date: '2025-10-09'
 story_type: lab
 photos:

@@ -1,5 +1,5 @@
 ---
-title: "Joint seminar at Uppsala University"
+title: Joint seminar with Uppsala University on AI in criminal investigations
 date: '2025-11-05'
 story_type: press
 photos:

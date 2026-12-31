@@ -1,5 +1,5 @@
 ---
-title: "ACL 2026 구두 발표"
+title: "학생 연구자들과 함께한 샌디에이고 ACL 2026, VishBox v2 구두 발표"
 date: '2026-07-05'
 story_type: lab
 photos:

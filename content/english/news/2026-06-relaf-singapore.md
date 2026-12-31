@@ -1,5 +1,5 @@
 ---
-title: "Presentation at RELAF 2026"
+title: "DeepCASE and DNA evidence at the RELAF workshop in Singapore"
 date: '2026-06-08'
 story_type: lab
 stack_photos: true

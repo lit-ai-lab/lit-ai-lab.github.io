@@ -1,5 +1,5 @@
 ---
-title: "Meeting with Utrecht law researchers"
+title: "Discussing public sector uses of legal AI with Utrecht law researchers"
 date: '2025-10-06'
 story_type: lab
 photos:

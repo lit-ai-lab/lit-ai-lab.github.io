@@ -1,5 +1,5 @@
 ---
-title: "Global Basic Research Laboratory grant"
+title: Research team wins NRF support for generative AI watermarking
 date: '2025-06-12'
 story_type: press
 photos:

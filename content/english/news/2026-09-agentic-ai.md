@@ -1,5 +1,5 @@
 ---
-title: "Book chapter on AI and law"
+title: Sungmi Park contributes a chapter on responsibility for AI agents
 date: '2026-09-24'
 story_type: press
 photos:

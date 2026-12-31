@@ -1,5 +1,5 @@
 ---
-title: "IEEE Access 논문 게재"
+title: VishBox 연구, IEEE Access 게재와 ACL 2026 구두 발표 채택
 date: '2026-07-02'
 story_type: press
 photos:

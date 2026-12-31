@@ -1,5 +1,5 @@
 ---
-title: "RELAF 2026 연구 발표"
+title: "싱가포르 RELAF 워크숍에서 DeepCASE와 DNA 증거 연구 소개"
 date: '2026-06-08'
 story_type: lab
 stack_photos: true

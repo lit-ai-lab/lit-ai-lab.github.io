@@ -1,5 +1,5 @@
 ---
-title: "글로벌 기초연구실 과제 선정"
+title: 생성형 AI 워터마킹 공동연구팀, 글로벌 기초연구실 선정
 date: '2025-06-12'
 story_type: press
 photos:

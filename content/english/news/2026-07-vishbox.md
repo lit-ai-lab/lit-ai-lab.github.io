@@ -1,5 +1,5 @@
 ---
-title: "Paper in IEEE Access"
+title: VishBox appears in IEEE Access and earns an oral presentation at ACL 2026
 date: '2026-07-02'
 story_type: press
 photos:

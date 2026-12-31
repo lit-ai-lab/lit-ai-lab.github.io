@@ -1,5 +1,5 @@
 ---
-title: "Paper in Knowledge-Based Systems"
+title: Knowledge-Based Systems publishes our study on causal reasoning in legal AI
 date: '2026-10-09'
 story_type: lab
 photos:

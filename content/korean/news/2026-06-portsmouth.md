@@ -1,5 +1,5 @@
 ---
-title: "포츠머스대 연구 미팅"
+title: "포츠머스대에서 VishBox 발표 및 Vas Karagiannopoulos 교수와 연구 미팅"
 date: '2026-06-17'
 story_type: lab
 photos:

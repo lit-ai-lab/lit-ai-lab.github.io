@@ -1,5 +1,5 @@
 ---
-title: "『인공지능의 법과 정책』 공동 집필"
+title: 박성미 교수, 『인공지능의 법과 정책』 공동 집필
 date: '2026-09-24'
 story_type: press
 photos:
