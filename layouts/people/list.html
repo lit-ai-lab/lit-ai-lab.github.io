@@ -1,51 +1,13 @@
 {{ define "main" }}
   {{ partial "page-header" . }}
-  <section class="section">
-    <div class="container">
-      {{ $ko := eq .Lang "ko" }}
-      {{ $lab := cond $ko "https://demo.litailab.com/" "https://demo.litailab.com/en" }}
-      <a href="#members" class="sr-only focus:not-sr-only">
-        {{ if $ko }}구성원 명단으로 건너뛰기{{ else }}Skip to member list{{ end }}
-      </a>
-      <iframe
-        class="mb-12 block w-full rounded-xl border border-border dark:border-darkmode-border"
-        style="height:clamp(520px, calc(100svh - 14rem), 800px)"
-        src="{{ $lab }}"
-        title="{{ if $ko }}LIT AI Lab 2층 3D 연구실{{ else }}LIT AI Lab 3D tour, second floor{{ end }}"
-        referrerpolicy="no-referrer"></iframe>
-      <h2 id="members" tabindex="-1" class="h3 mb-6 scroll-mt-28">{{ T "investigator" }}</h2>
-      <div class="row mb-14">
-        <div class="lg:col-4 md:col-6">
-          <article class="bg-light dark:bg-darkmode-light rounded p-8 text-center">
-            {{ partial "photo.html" (dict "id" "sungmi" "name" (cond (eq .Lang "ko") "박성미" "Sungmi Park") "group" "people") }}
-            <h4 class="mb-3">{{ if eq .Lang "ko" }}박성미{{ else }}Sungmi Park, Ph.D.{{ end }}</h4>
-            <p class="mb-4">{{ T "professor" }}<br>{{ T "school" }}</p>
-            <ul class="social-icons">
-              <li><a href="mailto:sungmi.park@hallym.ac.kr" aria-label="sungmi.park@hallym.ac.kr"><i class="fa-solid fa-envelope"></i></a></li>
-              <li><a href="https://orcid.org/0000-0003-2265-3013" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a></li>
-              <li><a href="https://www.linkedin.com/in/sungmi-park-5560b0147/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
-              <li><a href="https://github.com/outspark" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-      <h2 class="h3 mb-6">{{ T "researchers" }}</h2>
-      <div class="row gy-4 mb-14">
-        {{ range slice "phd" "master" "undergrad" }}
-          {{ range where site.Data.lab.researchers "level" . }}
-            {{ partial "components/member-card" (dict "member" . "lang" $.Lang) }}
-          {{ end }}
-        {{ end }}
-      </div>
-      {{ with site.Data.lab.alumni }}
-        <h2 class="h3 mb-6">{{ T "alumni" }}</h2>
-        <div class="row gy-4">
-          {{ range . }}
-            {{ partial "components/member-card" (dict "member" . "lang" $.Lang) }}
-          {{ end }}
-        </div>
-      {{ end }}
-    </div>
-  </section>
-  {{ with resources.Get "js/photos.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
+  <div class="container py-6 md:py-9">
+    {{ $ko := eq .Lang "ko" }}
+    {{ $lab := cond $ko "https://demo.litailab.com/" "https://demo.litailab.com/en" }}
+    <iframe
+      class="block w-full rounded-xl border border-border dark:border-darkmode-border"
+      style="height:clamp(520px, calc(100svh - 14rem), 800px)"
+      src="{{ $lab }}"
+      title="{{ if $ko }}LIT AI Lab 2층 3D 연구실{{ else }}LIT AI Lab 3D tour, second floor{{ end }}"
+      referrerpolicy="no-referrer"></iframe>
+  </div>
 {{ end }}
