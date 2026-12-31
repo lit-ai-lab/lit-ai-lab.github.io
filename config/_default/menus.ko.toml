@@ -12,7 +12,7 @@ weight = 2
 
 [[main]]
 identifier = "systems"
-name = "개발시스템"
+name = "시스템"
 url = "/systems/"
 weight = 3
 
