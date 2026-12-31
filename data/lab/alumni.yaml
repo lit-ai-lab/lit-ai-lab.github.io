@@ -1,14 +1,15 @@
-- id: yunyi
-  name:
-    en: Yunyi Hong
-    ko: 홍윤이
-  level: undergrad
-  github: https://github.com/
-  linkedin: https://www.linkedin.com/
 - id: yoonmo
   name:
     en: Yoonmo Yang
     ko: 양윤모
-  level: undergrad
-  github: https://github.com/
+  linkedin: https://www.linkedin.com/
+- id: yunyi
+  name:
+    en: Yunyi Hong
+    ko: 홍윤이
+  linkedin: https://www.linkedin.com/
+- id: junha
+  name:
+    en: Junha Song
+    ko: 송준하
   linkedin: https://www.linkedin.com/

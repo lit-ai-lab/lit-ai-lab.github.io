@@ -3,9 +3,9 @@
   <article class="h-full bg-light dark:bg-darkmode-light rounded p-8 text-center">
     {{ partial "photo.html" (dict "id" .member.id "name" $name "group" "people") }}
     <h4 class="mb-3">{{ $name }}</h4>
-    <p class="mb-4">{{ T .member.level }}{{ with .member.email }}<br>{{ T "email" }}: <a class="hover:underline" href="mailto:{{ . }}">{{ . }}</a>{{ end }}</p>
+    {{ if or .member.level .member.email }}<p class="mb-4">{{ with .member.level }}{{ T . }}<br>{{ end }}{{ with .member.email }}{{ T "email" }}: <a class="hover:underline" href="mailto:{{ . }}">{{ . }}</a>{{ end }}</p>{{ end }}
     <ul class="social-icons">
-      <li><a href="{{ .member.github }}" aria-label="{{ $name }} GitHub"><i class="fa-brands fa-github"></i></a></li>
+      {{ with .member.github }}<li><a href="{{ . }}" aria-label="{{ $name }} GitHub"><i class="fa-brands fa-github"></i></a></li>{{ end }}
       <li><a href="{{ .member.linkedin }}" aria-label="{{ $name }} LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
     </ul>
   </article>
