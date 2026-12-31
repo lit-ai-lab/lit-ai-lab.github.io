@@ -7,6 +7,21 @@
           {{ partial "news-meta.html" . }}
           <div class="content">
             {{ .Content }}
+            {{ with .Params.photos }}
+              <div class="not-prose mx-auto my-6 grid max-w-4xl gap-5 {{ if and (gt (len .) 1) (not $.Params.stack_photos) }}md:grid-cols-2{{ end }}">
+                {{ range . }}
+                  {{ $photo := resources.Get (printf "images/news/%s" .file) }}
+                  {{ if not $photo }}{{ errorf "Missing news photo %s in %s" .file $.File.Path }}{{ end }}
+                  <figure class="m-0 min-w-0 text-center">
+                    {{ if .figure }}<a href="{{ $photo.RelPermalink }}" class="block cursor-zoom-in" aria-label="{{ if eq $.Lang "ko" }}그림 원본 보기{{ else }}View full-size figure{{ end }} ({{ .alt }})">{{ end }}
+                    <img class="mx-auto mb-0 block h-auto max-h-[34rem] w-auto max-w-full rounded-md" src="{{ $photo.RelPermalink }}"
+                      alt="{{ .alt }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" loading="lazy" decoding="async">
+                    {{ if .figure }}</a>{{ end }}
+                    <figcaption class="mt-2 text-center text-sm text-gray-600 dark:text-gray-300">{{ .caption }}</figcaption>
+                  </figure>
+                {{ end }}
+              </div>
+            {{ end }}
             {{ with .Params.sources }}
               <h2 class="h5">{{ T "sources" }}</h2>
               <ul>

@@ -7,5 +7,7 @@ funder: National Research Foundation of Korea
 role: co
 start_date: '2025-06-01'
 end_date: '2028-05-01'
-description: The team studies how watermarks can trace the origin of AI-generated content. The lab examines legal questions surrounding their use.
+description: "We examine how watermarks can help identify AI-generated content and meet disclosure requirements."
 ---
+
+A platform may need to tell users that AI generated an image. What can a watermark establish about the image’s origin, and what information should the user see? Our lab compares legal requirements for identifying AI-generated content and examines how the technical team can account for them when designing and verifying watermarks.
