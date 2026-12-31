@@ -11,4 +11,4 @@ sources:
   url: https://lifenlearning.chosun.com/pan/site/data/html_dir/2025/06/12/2025061202207.html
 ---
 
-The National Research Foundation of Korea selected the team for its Global Basic Research Laboratory program. Sungmi Park studies legal issues surrounding the use of watermarks to trace the origin of AI-generated content.
+Professor Jong-Uk Hou leads the generative AI watermarking project as principal investigator. The National Research Foundation of Korea selected the project for its Global Basic Research Laboratory program. Professor Sungmi Park studies the legal issues involved in using watermarks to trace the origin of AI-generated content.

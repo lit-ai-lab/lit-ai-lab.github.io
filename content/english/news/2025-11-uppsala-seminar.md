@@ -5,7 +5,7 @@ story_type: press
 photos:
 - file: uppsala-seminar.jpg
   alt: "Sungmi Park presents a slide on AI agents in digital forensics."
-  caption: "Joint seminar at Uppsala University, September 2025"
+  caption: "Joint seminar at Uppsala University"
 sources:
 - label: Sports Chosun
   url: https://www.sportschosun.com/life/2025-11-05/202511050100037710005290
@@ -13,6 +13,6 @@ sources:
   url: https://khanews.com/news/articleView.html?idxno=238813
 ---
 
-On September 22 and 24, representatives of Hallym University visited Uppsala University in Sweden to discuss joint research in forensic science with Professor Marie Allen’s team.
+Representatives of Hallym University visited Uppsala University in Sweden to discuss joint research in forensic science with Professor Marie Allen’s team.
 
 At the joint seminar, Sungmi Park presented the lab’s work on AI agents in digital forensics and showed how DeepCASE helps investigators review the reasoning in a case.

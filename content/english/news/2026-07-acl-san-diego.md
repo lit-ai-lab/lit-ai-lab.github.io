@@ -14,6 +14,6 @@ sources:
   url: https://aclanthology.org/2026.acl-industry.145/
 ---
 
-Our students and researchers traveled to San Diego for the 64th Annual Meeting of the Association for Computational Linguistics (ACL). On July 5, the team gave an oral presentation on VishBox v2 in the Industry Track.
+Our students and researchers traveled to San Diego for the 64th Annual Meeting of the Association for Computational Linguistics (ACL 2026, CORE A*). The team gave an oral presentation on VishBox v2 in the Industry Track.
 
 Daon Choi, Yoonmo Yang and Yunyi Hong co-authored the paper. The team analyzed 571 rounds of simulated calls to study how the caller’s approach and the recipient’s responses change as a conversation unfolds.

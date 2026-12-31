@@ -1,6 +1,6 @@
 ---
 title: "Marie Allen and Moa Lidén visit Hallym for joint research on DNA evidence"
-date: '2026-12-08'
+date: '2026-12-07'
 story_type: lab
 photos:
 - file: uppsala-hallym-meeting.png
@@ -11,6 +11,6 @@ photos:
   caption: "An argument graph linking claims and evidence"
 ---
 
-On December 8, we welcomed Professors Marie Allen and Moa Lidén of Uppsala University to Hallym. Allen studies forensic genetics, and Lidén studies how people evaluate evidence in criminal cases.
+Professor Moa Lidén of Uppsala University joined us at Hallym to work on the interpretation of DNA evidence. Her colleague Professor Marie Allen also joined the project. Lidén studies how people evaluate evidence in criminal cases, and Allen specializes in forensic genetics.
 
-During the visit, we worked together on how to represent arguments about DNA evidence. At our December 11 meeting, we reviewed how to connect claims and supporting evidence in an argument graph.
+We identified claims about DNA evidence and examined how to link each claim to its supporting evidence in an argument graph.
