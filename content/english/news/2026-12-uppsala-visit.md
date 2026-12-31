@@ -1,5 +1,5 @@
 ---
-title: "Marie Allen and Moa Lidén visit Hallym for joint research on DNA evidence"
+title: "Uppsala University researchers visit Hallym for a joint study on interpreting DNA evidence"
 date: '2026-12-07'
 story_type: lab
 photos:

@@ -1,5 +1,5 @@
 ---
-title: "VishBox presentation and research meeting with Vas Karagiannopoulos in Portsmouth"
+title: "VishBox presentation and research meeting at the University of Portsmouth"
 date: '2026-06-17'
 story_type: lab
 photos:
@@ -18,4 +18,4 @@ Sungmi Park presented VishBox at the 15th International Counter Fraud, Cybercrim
 
 The talk explored how AI agents can simulate both sides of a voice phishing call. We use these conversations to study how the recipient responds to pressure over the course of a call.
 
-During the visit, we also met with Vasileios (Vas) Karagiannopoulos of the university’s Centre for Cybercrime and Economic Crime.
+During the visit, we also met with Vasileios Karagiannopoulos of the university’s Centre for Cybercrime and Economic Crime.
