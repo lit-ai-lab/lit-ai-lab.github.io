@@ -21,7 +21,7 @@
             {{ end }}
           </ul>
         {{ end }}
-        <p class="mt-12 border-t border-border pt-5 dark:border-darkmode-border"><a class="underline-offset-4 hover:underline" href="{{ "systems/" | relLangURL }}">{{ T "all_systems" }}</a></p>
+        {{ partial "back-to-list.html" . }}
       </article>
     </div>
   </section>
