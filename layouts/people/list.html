@@ -16,21 +16,19 @@
           </article>
         </div>
       </div>
-      {{ range slice "phd" "master" "undergrad" }}
-        {{ with where site.Data.lab.researchers "level" . }}
-          <h2 class="h3 mb-6">{{ T (printf "%s_group" (index . 0).level) }}</h2>
-          <div class="row gy-4 mb-14">
-            {{ range . }}
-              {{ partial "components/member-card" (dict "member" . "lang" $.Lang) }}
-            {{ end }}
-          </div>
+      <h2 class="h3 mb-6">{{ T "researchers" }}</h2>
+      <div class="row gy-4 mb-14">
+        {{ range slice "phd" "master" "undergrad" }}
+          {{ range where site.Data.lab.researchers "level" . }}
+            {{ partial "components/member-card" (dict "member" . "lang" $.Lang) }}
+          {{ end }}
         {{ end }}
-      {{ end }}
+      </div>
       {{ with site.Data.lab.alumni }}
         <h2 class="h3 mb-6">{{ T "alumni" }}</h2>
         <div class="row gy-4">
           {{ range . }}
-            {{ partial "components/member-card" (dict "member" . "lang" $.Lang "level" true) }}
+            {{ partial "components/member-card" (dict "member" . "lang" $.Lang) }}
           {{ end }}
         </div>
       {{ end }}

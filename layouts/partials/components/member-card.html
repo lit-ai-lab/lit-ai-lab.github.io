@@ -3,7 +3,7 @@
   <article class="bg-light dark:bg-darkmode-light rounded p-8 text-center">
     {{ partial "photo.html" (dict "id" .member.id "name" $name "group" "people") }}
     <h4 class="mb-3">{{ $name }}</h4>
-    {{ if .level }}<p class="mb-4">{{ T .member.level }}</p>{{ end }}
+    <p class="mb-4">{{ T .member.level }}{{ if isset .member "email" }}<br>{{ T "email" }}: {{ with .member.email }}<a class="hover:underline" href="mailto:{{ . }}">{{ . }}</a>{{ end }}{{ end }}</p>
     <ul class="social-icons">
       <li><a href="{{ .member.github }}" aria-label="{{ $name }} GitHub"><i class="fa-brands fa-github"></i></a></li>
       <li><a href="{{ .member.linkedin }}" aria-label="{{ $name }} LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
