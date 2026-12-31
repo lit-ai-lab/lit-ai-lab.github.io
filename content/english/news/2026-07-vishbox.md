@@ -18,6 +18,6 @@ sources:
   url: https://aclanthology.org/2026.acl-industry.145.pdf
 ---
 
-The team’s paper on VishBox appeared in IEEE Access (JCR: Top 33.5%, Q2, Electrical & Electronic Engineering). VishBox v2, our follow-up study, was accepted for an oral presentation in the Industry Track at ACL 2026 (top-tier CS conference, CORE A*).
+The team’s paper on VishBox appeared in IEEE Access (JCR: Top 33.5%, Q2, Electrical & Electronic Engineering). VishBox v2, our follow-up study, was accepted for an oral presentation in the Industry Track at ACL 2026 (top-tier CS conference).
 
 Yoonmo Yang, Daon Choi and Yunyi Hong helped develop a system that simulates voice phishing calls with AI agents. In VishBox v2, the team studied how a scammer’s tactics and a target’s responses change over the course of a conversation.
