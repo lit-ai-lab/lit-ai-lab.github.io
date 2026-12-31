@@ -1,5 +1,0 @@
----
-title: Funding
-aliases:
-- /projects/
----

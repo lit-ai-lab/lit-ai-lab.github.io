@@ -5,7 +5,7 @@ story_type: lab
 month_only: true
 sources:
 - label: 연구과제 보기
-  url: /funding/
+  url: /projects/
 ---
 
 박성미 교수가 연구책임을 맡아 2031년 2월까지 다중 에이전트 기반 가설 검증 시스템을 연구합니다. 수사 전문가의 지식을 바탕으로 여러 AI 에이전트가 같은 증거를 놓고 서로 다른 가설을 검토하고 반론을 제시하도록 설계합니다.

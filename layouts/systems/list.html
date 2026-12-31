@@ -4,7 +4,7 @@
     <div class="container space-y-16 lg:space-y-24">
       {{ range site.Data.lab.systems }}
         {{ $image := (resources.Get (printf "images/systems/%s" .image)).Fit "1600x1600 webp q88" }}
-        <article id="{{ .name | urlize }}" class="grid scroll-mt-28 items-center gap-x-12 gap-y-6 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+        <article class="grid items-center gap-x-12 gap-y-6 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
           <figure>
             <img class="w-full border border-border dark:border-darkmode-border" src="{{ $image.RelPermalink }}" alt="{{ index .caption $.Lang }}" width="{{ $image.Width }}" height="{{ $image.Height }}" loading="lazy">
             <figcaption class="mt-2 text-sm text-gray-600 dark:text-gray-300">{{ index .caption $.Lang }}</figcaption>

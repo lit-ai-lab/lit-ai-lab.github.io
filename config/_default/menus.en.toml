@@ -5,9 +5,9 @@ url = "/"
 weight = 1
 
 [[main]]
-identifier = "funding"
-name = "Funding"
-url = "/funding/"
+identifier = "projects"
+name = "Projects"
+url = "/projects/"
 weight = 2
 
 [[main]]
@@ -17,36 +17,30 @@ url = "/systems/"
 weight = 3
 
 [[main]]
-identifier = "research"
-name = "Research"
-url = "/research/"
-weight = 4
-
-[[main]]
 identifier = "publications"
 name = "Publications"
 url = "/publications/"
-weight = 5
+weight = 4
 
 [[main]]
 identifier = "news"
 name = "News"
 url = "/news/"
-weight = 6
+weight = 5
 
 [[main]]
 identifier = "people"
 name = "People"
 url = "/people/"
-weight = 7
+weight = 6
 
 [[main]]
 identifier = "collaboration"
 name = "Collaboration"
 url = "/collaboration/"
-weight = 8
+weight = 7
 
 [[main]]
 name = "Contact"
 url = "/contact/"
-weight = 9
+weight = 8

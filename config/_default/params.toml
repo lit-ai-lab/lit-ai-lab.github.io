@@ -50,7 +50,7 @@ link = "contact"
 [search]
 enable = true
 primary_color = "#121212"
-include_sections = ["news", "funding"]
+include_sections = ["news", "projects"]
 show_image = false
 show_description = true
 show_tags = true

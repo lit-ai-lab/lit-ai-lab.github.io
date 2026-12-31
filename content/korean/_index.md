@@ -5,8 +5,8 @@ banner:
   content: "법률, 사이버보안, 의료 분야의 근거 기반 의사결정을 지원하는 인공지능 연구"
   button:
     enable: true
-    label: "연구 보기"
-    link: "/research/"
+    label: "연구과제 보기"
+    link: "/projects"
 
 # Research areas
 research:

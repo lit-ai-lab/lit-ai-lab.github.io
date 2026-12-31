@@ -73,35 +73,16 @@
 @media (min-width: 64rem) and (max-width: 79.999rem) {
   .navbar-nav .nav-link {
     padding-inline: 0.2rem;
-    font-size: 0.8125rem;
+    font-size: 0.875rem;
   }
   .navbar-nav > li {
-    margin-inline: 0 0.125rem !important;
-  }
-  .navbar-brand img {
-    width: 136px;
-  }
-}
-
-@media (min-width: 64rem) {
-  .navbar .theme-switcher {
-    margin-right: 0;
-  }
-  .navbar select {
-    margin-right: 0.75rem;
-  }
-  .navbar button[data-target="search-modal"] {
-    margin-right: 0.75rem;
-    padding-right: 0.75rem;
+    margin-inline: 0 0.25rem !important;
   }
 }
 
 @media (min-width: 80rem) {
   .navbar-nav > li {
-    margin-inline: 0 0.25rem !important;
-  }
-  .navbar-nav .nav-link {
-    font-size: 0.9375rem;
+    margin-inline: 0 1.25rem !important;
   }
 }
 

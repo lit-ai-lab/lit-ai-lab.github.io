@@ -8,6 +8,4 @@ role: pi
 start_date: '2024-11-01'
 end_date: '2025-02-01'
 description: 동영상 강의의 주요 내용을 요약하고 이를 바탕으로 수업자료를 만드는 AI 활용 방법을 연구했습니다.
-aliases:
-- /ko/projects/video-lectures/
 ---
