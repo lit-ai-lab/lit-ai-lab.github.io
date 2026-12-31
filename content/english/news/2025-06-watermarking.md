@@ -2,10 +2,6 @@
 title: Research team wins NRF support for generative AI watermarking
 date: '2025-06-12'
 story_type: press
-photos:
-- file: watermarking-team.jpg
-  alt: "Portraits of the four researchers on the AI watermarking project."
-  caption: "The watermarking research team, from Life & Learning"
 sources:
 - label: Gangwon No Cut News
   url: https://mgw.nocutnews.co.kr/news/6354030

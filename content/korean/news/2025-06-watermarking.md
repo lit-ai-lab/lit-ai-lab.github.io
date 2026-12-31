@@ -2,10 +2,6 @@
 title: 생성형 AI 워터마킹 공동연구팀, 글로벌 기초연구실 선정
 date: '2025-06-12'
 story_type: press
-photos:
-- file: watermarking-team.jpg
-  alt: "생성형 AI 워터마킹 과제에 참여한 교수 네 명의 사진"
-  caption: "워터마킹 공동연구팀 (라이프&러닝)"
 sources:
 - label: 강원노컷뉴스
   url: https://mgw.nocutnews.co.kr/news/6354030

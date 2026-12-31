@@ -8,10 +8,7 @@
             <a class="group grid grid-cols-[auto_1fr_auto] items-center gap-x-4 gap-y-1 py-3 md:grid-cols-[6.5rem_6.5rem_minmax(0,1fr)_auto] md:py-4" href="{{ .RelPermalink }}">
               <time class="text-sm tabular-nums text-gray-600 dark:text-gray-300" datetime="{{ .Date.Format (cond .Params.month_only "2006-01" "2006-01-02") }}">{{ .Date.Format (cond .Params.month_only "2006.01" "2006.01.02") }}</time>
               <span class="text-sm text-gray-600 dark:text-gray-300">{{ T .Params.story_type }}</span>
-              <h2 class="col-span-2 font-primary text-[15px] font-normal leading-relaxed group-hover:underline underline-offset-4 md:col-span-1 md:text-base">{{ .Title }}{{ with .Params.photos }}
-                <i class="fa-solid fa-camera ml-1 text-xs text-text-light" aria-hidden="true"></i>
-                <span class="sr-only">{{ if eq $.Lang "ko" }}사진 {{ len . }}장{{ else }}{{ len . }} {{ cond (eq (len .) 1) "photo" "photos" }}{{ end }}</span>
-              {{ end }}</h2>
+              <h2 class="col-span-2 font-primary text-[15px] font-normal leading-relaxed group-hover:underline underline-offset-4 md:col-span-1 md:text-base">{{ .Title }}</h2>
               <i class="fa-solid fa-chevron-right col-start-3 row-span-2 row-start-1 text-xs text-text-light md:col-start-4 md:row-span-1" aria-hidden="true"></i>
             </a>
           </li>
