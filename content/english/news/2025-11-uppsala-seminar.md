@@ -13,6 +13,6 @@ sources:
   url: https://khanews.com/news/articleView.html?idxno=238813
 ---
 
-On September 22 and 24, Sungmi Park and Roseop Park of Hallym University met with Marie Allen’s team at Uppsala University in Sweden. The researchers discussed how the two universities could work together on forensic science.
+On September 22 and 24, representatives of Hallym University visited Uppsala University in Sweden to discuss joint research in forensic science with Professor Marie Allen’s team.
 
 At the joint seminar, Sungmi Park presented the lab’s work on AI agents in digital forensics and showed how DeepCASE helps investigators review the reasoning in a case.
