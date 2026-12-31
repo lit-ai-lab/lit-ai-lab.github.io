@@ -8,4 +8,6 @@ role: pi
 start_date: '2026-03-01'
 end_date: '2031-02-01'
 description: 수사 전문가의 지식을 바탕으로 여러 AI 에이전트가 같은 증거를 놓고 서로 다른 가설을 검토하고 반론을 제시합니다.
+aliases:
+- /ko/projects/investigative-hypotheses/
 ---

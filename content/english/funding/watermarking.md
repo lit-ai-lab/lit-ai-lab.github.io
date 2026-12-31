@@ -8,4 +8,6 @@ role: co
 start_date: '2025-06-01'
 end_date: '2028-05-01'
 description: The team studies how watermarks can trace the origin of AI-generated content. The lab examines legal questions surrounding their use.
+aliases:
+- /projects/watermarking/
 ---

@@ -6,7 +6,7 @@ banner:
   button:
     enable: true
     label: "Explore Our Research"
-    link: "/projects"
+    link: "/research/"
 
 # Research areas
 research:

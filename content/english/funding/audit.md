@@ -8,4 +8,6 @@ role: co
 start_date: '2025-03-01'
 end_date: '2025-08-01'
 description: This study explored how AI could help auditors review and analyze the findings of internal audits.
+aliases:
+- /projects/audit/
 ---

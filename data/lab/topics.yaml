@@ -1,0 +1,48 @@
+- title:
+    ko: 형사사건 논증과 가설 검증
+    en: Argumentation and Hypothesis Testing in Criminal Cases
+  text:
+    ko: 같은 증거를 놓고 유죄와 무죄의 논거를 함께 세우고, 반박을 거치며 어떤 가설이 남는지 확인하는 연구
+    en: We build arguments for and against guilt from the same evidence and test which hypotheses survive rebuttal.
+  systems: [ALEX]
+  papers:
+  - label: Artificial Intelligence and Law, 2025
+    url: https://doi.org/10.1007/s10506-025-09432-2
+  funding: [investigative-hypotheses]
+- title:
+    ko: DNA 증거 논증
+    en: Arguments about DNA Evidence
+  text:
+    ko: 판결문에서 DNA 증거를 둘러싼 논증을 그래프로 정리하고, 그 구조를 이용해 반론을 생성하는 연구
+    en: We map the arguments that court decisions make about DNA evidence as graphs, then use that structure to generate counterarguments.
+  papers:
+  - label: RELAF at ICAIL 2026
+    url: https://ceur-ws.org/Vol-4253/paper2.pdf
+- title:
+    ko: 보이스피싱 시뮬레이션
+    en: Voice Phishing Simulation
+  text:
+    ko: 사기범과 피해자 역할의 AI 에이전트가 나누는 대화로 설득 수법과 피해자의 반응을 살피고, 사이버보안 교육에 활용하는 연구
+    en: We use conversations between AI agents playing the scammer and the target to study persuasion tactics and support cybersecurity education.
+  systems: [VishBox]
+  papers:
+  - label: IEEE Access, 2026
+    url: https://doi.org/10.1109/ACCESS.2026.3667823
+  - label: ACL 2026, Industry Track
+    url: https://aclanthology.org/2026.acl-industry.145/
+- title:
+    ko: 법률 추론 능력 평가
+    en: Evaluating Legal Reasoning
+  text:
+    ko: 정답을 맞힌 언어모델이 근거까지 제대로 제시하는지 따져 법적 인과추론 능력을 평가하는 연구
+    en: We evaluate legal causal reasoning by asking whether a language model that gives the right answer also gives sound reasons for it.
+  papers:
+  - label: Knowledge-Based Systems, 2026
+    url: https://doi.org/10.1016/j.knosys.2026.116625
+- title:
+    ko: LLM 가드레일 평가
+    en: Evaluating LLM Guardrails
+  text:
+    ko: 언어모델이 위험한 요청에 응하거나 적절한 요청을 거절하는 상황을 분석하고, 가드레일의 효과를 평가하는 연구
+    en: We examine when language models comply with harmful requests or refuse appropriate ones, and measure how well guardrails work.
+  funding: [guardrails]

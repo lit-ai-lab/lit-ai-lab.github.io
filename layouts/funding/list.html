@@ -1,0 +1,31 @@
+{{ define "main" }}
+  {{ partial "page-header" . }}
+  <section class="section-sm">
+    <div class="container">
+      {{ with .Content }}<div class="content mb-16">{{ . }}</div>{{ end }}
+      {{ range slice "external" "internal" }}
+        {{ $group := . }}
+        {{ with where $.RegularPages "Params.funding" $group }}
+          <section class="mb-14 last:mb-0" aria-labelledby="heading-{{ $group }}">
+            <h2 class="h3 mb-5" id="heading-{{ $group }}">{{ T $group }} ({{ len . }})</h2>
+            <table id="{{ $group }}" class="block w-full border-t border-border text-left dark:border-darkmode-border md:table md:table-fixed">
+              <thead class="hidden md:table-header-group">
+                <tr class="text-[15px] text-gray-600 dark:text-gray-300 md:border-b md:border-border md:dark:border-darkmode-border">
+                  <th scope="col" class="py-3 pr-6 font-medium">{{ T "grant_title" }}</th>
+                  <th scope="col" class="py-3 pr-6 font-medium md:w-[24%]">{{ T "funder" }}</th>
+                  <th scope="col" class="py-3 pr-6 font-medium md:w-[11.5rem]">{{ T "period" }}</th>
+                  <th scope="col" class="py-3 font-medium md:w-[7rem]">{{ T "status" }}</th>
+                </tr>
+              </thead>
+              <tbody class="block md:table-row-group">
+                {{ range .ByWeight }}
+                  {{ partial "components/funding-row" . }}
+                {{ end }}
+              </tbody>
+            </table>
+          </section>
+        {{ end }}
+      {{ end }}
+    </div>
+  </section>
+{{ end }}

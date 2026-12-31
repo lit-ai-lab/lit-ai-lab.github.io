@@ -105,7 +105,7 @@ target = "content"
 lang = "en"
 excludeFiles = [
   "about/**", "pages/elements.md", "sections/testimonial.md", "authors/**",
-  "blog/**", "projects/dfexpert.md", "projects/digital-evidence.md"
+  "blog/**", "funding/dfexpert.md", "funding/digital-evidence.md"
 ]
 
 [[mounts]]

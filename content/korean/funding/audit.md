@@ -8,4 +8,6 @@ role: co
 start_date: '2025-03-01'
 end_date: '2025-08-01'
 description: 자체감사 결과를 검토하고 분석하는 과정에 인공지능을 활용하는 방법을 연구했습니다.
+aliases:
+- /ko/projects/audit/
 ---

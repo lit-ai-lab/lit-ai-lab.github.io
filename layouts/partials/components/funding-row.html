@@ -1,0 +1,15 @@
+<tr class="block border-b border-border py-5 dark:border-darkmode-border md:table-row md:py-0">
+  <td class="block md:table-cell md:py-5 md:pr-6 md:align-middle">
+    <h3 class="h5 mb-1"><a class="underline-offset-4 hover:underline" href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p class="text-[15px] text-gray-600 dark:text-gray-300">{{ T .Params.role }}</p>
+  </td>
+  <td class="mt-2 block text-[15px] md:mt-0 md:table-cell md:py-5 md:pr-6 md:align-middle md:text-base">{{ .Params.funder }}</td>
+  <td class="mt-1 inline-block whitespace-nowrap text-[15px] tabular-nums md:mt-0 md:table-cell md:py-5 md:pr-6 md:align-middle">{{ partial "project-period.html" . }}</td>
+  <td class="ml-2 inline-block md:ml-0 md:table-cell md:py-5 md:align-middle">
+    {{ if lt (time.Format "2006-01" .Params.end_date) (now.Format "2006-01") }}
+      <span class="inline-block whitespace-nowrap rounded-full bg-gray-100 px-2.5 py-0.5 text-[13px] text-gray-600 dark:bg-white/10 dark:text-gray-300">{{ T "completed" }}</span>
+    {{ else }}
+      <span class="inline-block whitespace-nowrap rounded-full bg-[#7723d3]/10 px-2.5 py-0.5 text-[13px] text-[#5f1cab] dark:bg-[#b388f0]/20 dark:text-[#d9c2fa]">{{ T "in_progress" }}</span>
+    {{ end }}
+  </td>
+</tr>
